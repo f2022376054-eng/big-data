@@ -1,0 +1,6 @@
+﻿platform,comments,avg_sentiment,Positive_share,Neutral_share,Negative_share,sentiment_weight,effect_on_budget
+Google,0.0,,,,,1.0,No change
+Instagram,200.0,0.333987,0.675,0.2,0.125,1.045426625,Small boost
+Facebook,200.0,0.1980295,0.445,0.38,0.175,0.977447875,Small penalty
+YouTube,200.0,0.278505,0.6,0.235,0.165,1.017685625,Small boost
+TikTok,200.0,0.1620135,0.43,0.325,0.245,0.9594398749999999,Small penalty

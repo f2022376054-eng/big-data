@@ -1,0 +1,831 @@
+﻿platform,comment_id,text,compound,sentiment
+Instagram,IN0001,Need this camera rig in my life 😍,0.3612,Positive
+Instagram,IN0002,Need this solar hat in my life 😍,0.4588,Positive
+Instagram,IN0003,Wow this is genius,0.5859,Positive
+Instagram,IN0004,Take my money already,0.0,Neutral
+Instagram,IN0005,"Perfect gift idea, thanks NovaTech",0.8591,Positive
+Instagram,IN0006,Best gadget ad I've seen all week,0.6369,Positive
+Instagram,IN0007,This is actually so cool,0.4572,Positive
+Instagram,IN0008,"Perfect gift idea, thanks NovaTech",0.8591,Positive
+Instagram,IN0009,The robot hand looks incredible,0.4939,Positive
+Instagram,IN0010,The MouthPad looks incredible,0.0,Neutral
+Instagram,IN0011,This is so fun to watch,0.6418,Positive
+Instagram,IN0012,"Just ordered the drone, can't wait 🔥",-0.1877,Negative
+Instagram,IN0013,This is so fun to watch,0.6418,Positive
+Instagram,IN0014,Super happy with my order,0.8225,Positive
+Instagram,IN0015,Overpriced and disappointing,-0.4939,Negative
+Instagram,IN0016,Overpriced and disappointing,-0.4939,Negative
+Instagram,IN0017,"Great quality, fast delivery to Faisalabad",0.6249,Positive
+Instagram,IN0018,Honestly impressive tech,0.743,Positive
+Instagram,IN0019,Honestly impressive tech,0.743,Positive
+Instagram,IN0020,Worst customer support ever,-0.34,Negative
+Instagram,IN0021,Need this smart guitar in my life 😍,0.6908,Positive
+Instagram,IN0022,"Bought two, worth every rupee",0.2263,Positive
+Instagram,IN0023,"Bought two, worth every rupee",0.2263,Positive
+Instagram,IN0024,"Ordered a month ago and still waiting, terrible service",-0.4767,Negative
+Instagram,IN0025,What is the battery capacity?,0.0,Neutral
+Instagram,IN0026,Which colours are there?,0.0,Neutral
+Instagram,IN0027,DM me the details,0.0,Neutral
+Instagram,IN0028,This camera rig is a waste of money,-0.5106,Negative
+Instagram,IN0029,"Bought two, worth every rupee",0.2263,Positive
+Instagram,IN0030,Got mine last week and it's amazing,0.5859,Positive
+Instagram,IN0031,What is the battery capacity?,0.0,Neutral
+Instagram,IN0032,Battery life looks bad,-0.5423,Negative
+Instagram,IN0033,"Perfect gift idea, thanks NovaTech",0.8591,Positive
+Instagram,IN0034,"Just ordered the AI glasses, can't wait 🔥",-0.1877,Negative
+Instagram,IN0035,When does the robot hand launch?,0.4939,Positive
+Instagram,IN0036,Need this robot hand in my life 😍,0.7351,Positive
+Instagram,IN0037,Is delivery available in Peshawar?,0.0,Neutral
+Instagram,IN0038,Take my money already,0.0,Neutral
+Instagram,IN0039,"Just ordered the smart guitar, can't wait 🔥",0.2406,Positive
+Instagram,IN0040,Got mine last week and it's amazing,0.5859,Positive
+Instagram,IN0041,Looks like a scam,-0.296,Negative
+Instagram,IN0042,Honestly impressive tech,0.743,Positive
+Instagram,IN0043,"Just ordered the drone, can't wait 🔥",-0.1877,Negative
+Instagram,IN0044,"Great quality, fast delivery to Karachi",0.6249,Positive
+Instagram,IN0045,Best gadget ad I've seen all week,0.6369,Positive
+Instagram,IN0046,Worst customer support ever,-0.34,Negative
+Instagram,IN0047,Can't stop watching this ad haha,0.5248,Positive
+Instagram,IN0048,What size is it,0.0,Neutral
+Instagram,IN0049,Love this robot hand!,0.8268,Positive
+Instagram,IN0050,Which colours are there?,0.0,Neutral
+Instagram,IN0051,This is actually so cool,0.4572,Positive
+Instagram,IN0052,"Bought two, worth every rupee",0.2263,Positive
+Instagram,IN0053,Link?,0.0,Neutral
+Instagram,IN0054,Mine broke after two days,-0.4215,Negative
+Instagram,IN0055,"Bought two, worth every rupee",0.2263,Positive
+Instagram,IN0056,"Ordered a month ago and still waiting, terrible service",-0.4767,Negative
+Instagram,IN0057,When does the camera rig launch?,-0.128,Negative
+Instagram,IN0058,Honestly impressive tech,0.743,Positive
+Instagram,IN0059,"Bought two, worth every rupee",0.2263,Positive
+Instagram,IN0060,The smart guitar looks incredible,0.4019,Positive
+Instagram,IN0061,Love this camera rig!,0.6114,Positive
+Instagram,IN0062,This is so fun to watch,0.6418,Positive
+Instagram,IN0063,Finally something new and exciting,0.4939,Positive
+Instagram,IN0064,Available in Peshawar?,0.0,Neutral
+Instagram,IN0065,"Perfect gift idea, thanks NovaTech",0.8591,Positive
+Instagram,IN0066,How much is the robot hand in Pakistan?,0.4939,Positive
+Instagram,IN0067,Take my money already,0.0,Neutral
+Instagram,IN0068,Battery life looks bad,-0.5423,Negative
+Instagram,IN0069,Wow this is genius,0.5859,Positive
+Instagram,IN0070,"Perfect gift idea, thanks NovaTech",0.8591,Positive
+Instagram,IN0071,"Great quality, fast delivery to Lahore",0.6249,Positive
+Instagram,IN0072,Wow this is genius,0.5859,Positive
+Instagram,IN0073,Worst customer support ever,-0.34,Negative
+Instagram,IN0074,My brother has the drone and he loves it,0.5719,Positive
+Instagram,IN0075,Same price in stores?,0.0,Neutral
+Instagram,IN0076,My brother has the AI glasses and he loves it,0.5719,Positive
+Instagram,IN0077,"Great quality, fast delivery to Quetta",0.6249,Positive
+Instagram,IN0078,"Perfect gift idea, thanks NovaTech",0.8591,Positive
+Instagram,IN0079,Can't stop watching this ad haha,0.5248,Positive
+Instagram,IN0080,Love this robot hand!,0.8268,Positive
+Instagram,IN0081,"Perfect gift idea, thanks NovaTech",0.8591,Positive
+Instagram,IN0082,The robot hand looks incredible,0.4939,Positive
+Instagram,IN0083,This is so fun to watch,0.6418,Positive
+Instagram,IN0084,This is so fun to watch,0.6418,Positive
+Instagram,IN0085,Price?,0.0,Neutral
+Instagram,IN0086,The smart guitar looks incredible,0.4019,Positive
+Instagram,IN0087,"Bought two, worth every rupee",0.2263,Positive
+Instagram,IN0088,Need this MouthPad in my life 😍,0.4588,Positive
+Instagram,IN0089,Wow this is genius,0.5859,Positive
+Instagram,IN0090,"Bought two, worth every rupee",0.2263,Positive
+Instagram,IN0091,My brother has the drone and he loves it,0.5719,Positive
+Instagram,IN0092,Finally something new and exciting,0.4939,Positive
+Instagram,IN0093,Super happy with my order,0.8225,Positive
+Instagram,IN0094,Price?,0.0,Neutral
+Instagram,IN0095,Got mine last week and it's amazing,0.5859,Positive
+Instagram,IN0096,Got mine last week and it's amazing,0.5859,Positive
+Instagram,IN0097,Worst customer support ever,-0.34,Negative
+Instagram,IN0098,Price?,0.0,Neutral
+Instagram,IN0099,Looks like a scam,-0.296,Negative
+Instagram,IN0100,Is cash on delivery an option?,0.0,Neutral
+Instagram,IN0101,Finally something new and exciting,0.4939,Positive
+Instagram,IN0102,Wow this is genius,0.5859,Positive
+Instagram,IN0103,"Bought two, worth every rupee",0.2263,Positive
+Instagram,IN0104,This is actually so cool,0.4572,Positive
+Instagram,IN0105,Super happy with my order,0.8225,Positive
+Instagram,IN0106,Is there a warranty on the robot hand?,0.4939,Positive
+Instagram,IN0107,Same price in stores?,0.0,Neutral
+Instagram,IN0108,"Just ordered the smart guitar, can't wait 🔥",0.2406,Positive
+Instagram,IN0109,This is so fun to watch,0.6418,Positive
+Instagram,IN0110,"Great quality, fast delivery to Islamabad",0.6249,Positive
+Instagram,IN0111,Fake reviews everywhere,-0.4767,Negative
+Instagram,IN0112,Super happy with my order,0.8225,Positive
+Instagram,IN0113,"Just ordered the MouthPad, can't wait 🔥",-0.1877,Negative
+Instagram,IN0114,My brother has the AI glasses and he loves it,0.5719,Positive
+Instagram,IN0115,Wow this is genius,0.5859,Positive
+Instagram,IN0116,Honestly impressive tech,0.743,Positive
+Instagram,IN0117,My brother has the smart guitar and he loves it,0.7506,Positive
+Instagram,IN0118,"Perfect gift idea, thanks NovaTech",0.8591,Positive
+Instagram,IN0119,Can't stop watching this ad haha,0.5248,Positive
+Instagram,IN0120,Finally something new and exciting,0.4939,Positive
+Instagram,IN0121,"Bought two, worth every rupee",0.2263,Positive
+Instagram,IN0122,The robot hand looks incredible,0.4939,Positive
+Instagram,IN0123,The solar hat looks incredible,0.0,Neutral
+Instagram,IN0124,This is actually so cool,0.4572,Positive
+Instagram,IN0125,Love this AI glasses!,0.6696,Positive
+Instagram,IN0126,"Great quality, fast delivery to Faisalabad",0.6249,Positive
+Instagram,IN0127,Best gadget ad I've seen all week,0.6369,Positive
+Instagram,IN0128,How much is the AI glasses in Pakistan?,0.0,Neutral
+Instagram,IN0129,"Just ordered the robot hand, can't wait 🔥",0.3527,Positive
+Instagram,IN0130,"Bought two, worth every rupee",0.2263,Positive
+Instagram,IN0131,"Bought two, worth every rupee",0.2263,Positive
+Instagram,IN0132,"Perfect gift idea, thanks NovaTech",0.8591,Positive
+Instagram,IN0133,Is delivery available in Rawalpindi?,0.0,Neutral
+Instagram,IN0134,Link?,0.0,Neutral
+Instagram,IN0135,Got mine last week and it's amazing,0.5859,Positive
+Instagram,IN0136,This is actually so cool,0.4572,Positive
+Instagram,IN0137,Can't stop watching this ad haha,0.5248,Positive
+Instagram,IN0138,"Perfect gift idea, thanks NovaTech",0.8591,Positive
+Instagram,IN0139,Can I order this from Multan,0.0,Neutral
+Instagram,IN0140,Finally something new and exciting,0.4939,Positive
+Instagram,IN0141,Wow this is genius,0.5859,Positive
+Instagram,IN0142,Is there a warranty on the smart guitar?,0.4019,Positive
+Instagram,IN0143,The AI glasses looks incredible,0.0,Neutral
+Instagram,IN0144,Best gadget ad I've seen all week,0.6369,Positive
+Instagram,IN0145,Can't stop watching this ad haha,0.5248,Positive
+Instagram,IN0146,Can't stop watching this ad haha,0.5248,Positive
+Instagram,IN0147,Take my money already,0.0,Neutral
+Instagram,IN0148,This robot hand is a waste of money,0.1027,Positive
+Instagram,IN0149,This is actually so cool,0.4572,Positive
+Instagram,IN0150,"Bought two, worth every rupee",0.2263,Positive
+Instagram,IN0151,"Just ordered the MouthPad, can't wait 🔥",-0.1877,Negative
+Instagram,IN0152,Finally something new and exciting,0.4939,Positive
+Instagram,IN0153,Wow this is genius,0.5859,Positive
+Instagram,IN0154,Honestly impressive tech,0.743,Positive
+Instagram,IN0155,Got mine last week and it's amazing,0.5859,Positive
+Instagram,IN0156,This is so fun to watch,0.6418,Positive
+Instagram,IN0157,Which colours are there?,0.0,Neutral
+Instagram,IN0158,The drone looks incredible,0.0,Neutral
+Instagram,IN0159,"Great quality, fast delivery to Multan",0.6249,Positive
+Instagram,IN0160,This is so fun to watch,0.6418,Positive
+Instagram,IN0161,Wow this is genius,0.5859,Positive
+Instagram,IN0162,Wow this is genius,0.5859,Positive
+Instagram,IN0163,Same price in stores?,0.0,Neutral
+Instagram,IN0164,This is actually so cool,0.4572,Positive
+Instagram,IN0165,"Just ordered the camera rig, can't wait 🔥",-0.3049,Negative
+Instagram,IN0166,Price?,0.0,Neutral
+Instagram,IN0167,What size is it,0.0,Neutral
+Instagram,IN0168,My brother has the AI glasses and he loves it,0.5719,Positive
+Instagram,IN0169,Same price in stores?,0.0,Neutral
+Instagram,IN0170,Best gadget ad I've seen all week,0.6369,Positive
+Instagram,IN0171,Finally something new and exciting,0.4939,Positive
+Instagram,IN0172,My brother has the solar hat and he loves it,0.5719,Positive
+Instagram,IN0173,Nobody needs a AI glasses,0.0,Neutral
+Instagram,IN0174,Which colours are there?,0.0,Neutral
+Instagram,IN0175,Another useless gadget,-0.4215,Negative
+Instagram,IN0176,"Great quality, fast delivery to Islamabad",0.6249,Positive
+Instagram,IN0177,The solar hat looks cheap and fragile,0.0,Neutral
+Instagram,IN0178,When does the solar hat launch?,0.0,Neutral
+Instagram,IN0179,My brother has the robot hand and he loves it,0.7845,Positive
+Instagram,IN0180,Wow this is genius,0.5859,Positive
+Instagram,IN0181,Got mine last week and it's amazing,0.5859,Positive
+Instagram,IN0182,Honestly impressive tech,0.743,Positive
+Instagram,IN0183,Best gadget ad I've seen all week,0.6369,Positive
+Instagram,IN0184,"Just ordered the drone, can't wait 🔥",-0.1877,Negative
+Instagram,IN0185,"Bought two, worth every rupee",0.2263,Positive
+Instagram,IN0186,Super happy with my order,0.8225,Positive
+Instagram,IN0187,What is the battery capacity?,0.0,Neutral
+Instagram,IN0188,Mine broke after two days,-0.4215,Negative
+Instagram,IN0189,Finally something new and exciting,0.4939,Positive
+Instagram,IN0190,Is delivery available in Karachi?,0.0,Neutral
+Instagram,IN0191,"Bought two, worth every rupee",0.2263,Positive
+Instagram,IN0192,Can I order this from Faisalabad,0.0,Neutral
+Instagram,IN0193,"Perfect gift idea, thanks NovaTech",0.8591,Positive
+Instagram,IN0194,This is actually so cool,0.4572,Positive
+Instagram,IN0195,This is so fun to watch,0.6418,Positive
+Instagram,IN0196,"Bought two, worth every rupee",0.2263,Positive
+Instagram,IN0197,Best gadget ad I've seen all week,0.6369,Positive
+Instagram,IN0198,Need this drone in my life 😍,0.4588,Positive
+Instagram,IN0199,The robot hand looks incredible,0.4939,Positive
+Instagram,IN0200,Take my money already,0.0,Neutral
+Facebook,FA0201,Is delivery available in Peshawar?,0.0,Neutral
+Facebook,FA0202,DM me the details,0.0,Neutral
+Facebook,FA0203,Can't stop watching this ad haha,0.5248,Positive
+Facebook,FA0204,Best gadget ad I've seen all week,0.6369,Positive
+Facebook,FA0205,Love this smart guitar!,0.8016,Positive
+Facebook,FA0206,Way too expensive for what it is,0.0,Neutral
+Facebook,FA0207,Honestly impressive tech,0.743,Positive
+Facebook,FA0208,Best gadget ad I've seen all week,0.6369,Positive
+Facebook,FA0209,Take my money already,0.0,Neutral
+Facebook,FA0210,Best gadget ad I've seen all week,0.6369,Positive
+Facebook,FA0211,Can't stop watching this ad haha,0.5248,Positive
+Facebook,FA0212,"Just ordered the AI glasses, can't wait 🔥",-0.1877,Negative
+Facebook,FA0213,Is delivery available in Lahore?,0.0,Neutral
+Facebook,FA0214,Honestly impressive tech,0.743,Positive
+Facebook,FA0215,Same price in stores?,0.0,Neutral
+Facebook,FA0216,This is actually so cool,0.4572,Positive
+Facebook,FA0217,Honestly impressive tech,0.743,Positive
+Facebook,FA0218,Love this AI glasses!,0.6696,Positive
+Facebook,FA0219,Which colours are there?,0.0,Neutral
+Facebook,FA0220,Need this smart guitar in my life 😍,0.6908,Positive
+Facebook,FA0221,Wow this is genius,0.5859,Positive
+Facebook,FA0222,Is cash on delivery an option?,0.0,Neutral
+Facebook,FA0223,Can't stop watching this ad haha,0.5248,Positive
+Facebook,FA0224,Take my money already,0.0,Neutral
+Facebook,FA0225,When does the MouthPad launch?,0.0,Neutral
+Facebook,FA0226,"Just ordered the robot hand, can't wait 🔥",0.3527,Positive
+Facebook,FA0227,Got mine last week and it's amazing,0.5859,Positive
+Facebook,FA0228,Love this drone!,0.6696,Positive
+Facebook,FA0229,My brother has the drone and he loves it,0.5719,Positive
+Facebook,FA0230,Stop showing me this ad,-0.296,Negative
+Facebook,FA0231,Can't stop watching this ad haha,0.5248,Positive
+Facebook,FA0232,Is cash on delivery an option?,0.0,Neutral
+Facebook,FA0233,My brother has the AI glasses and he loves it,0.5719,Positive
+Facebook,FA0234,Is there a warranty on the drone?,0.0,Neutral
+Facebook,FA0235,My brother has the camera rig and he loves it,0.4939,Positive
+Facebook,FA0236,Looks like a scam,-0.296,Negative
+Facebook,FA0237,"Bought two, worth every rupee",0.2263,Positive
+Facebook,FA0238,How much is the camera rig in Pakistan?,-0.128,Negative
+Facebook,FA0239,"Perfect gift idea, thanks NovaTech",0.8591,Positive
+Facebook,FA0240,Need this smart guitar in my life 😍,0.6908,Positive
+Facebook,FA0241,DM me the details,0.0,Neutral
+Facebook,FA0242,Price?,0.0,Neutral
+Facebook,FA0243,Which colours are there?,0.0,Neutral
+Facebook,FA0244,Does it come in black?,0.0,Neutral
+Facebook,FA0245,Is there a warranty on the robot hand?,0.4939,Positive
+Facebook,FA0246,Link?,0.0,Neutral
+Facebook,FA0247,Can I order this from Rawalpindi,0.0,Neutral
+Facebook,FA0248,Another useless gadget,-0.4215,Negative
+Facebook,FA0249,Same price in stores?,0.0,Neutral
+Facebook,FA0250,"Great quality, fast delivery to Faisalabad",0.6249,Positive
+Facebook,FA0251,Link?,0.0,Neutral
+Facebook,FA0252,This is actually so cool,0.4572,Positive
+Facebook,FA0253,Super happy with my order,0.8225,Positive
+Facebook,FA0254,"Great quality, fast delivery to Islamabad",0.6249,Positive
+Facebook,FA0255,This AI glasses is a waste of money,-0.4215,Negative
+Facebook,FA0256,"Just ordered the MouthPad, can't wait 🔥",-0.1877,Negative
+Facebook,FA0257,Same price in stores?,0.0,Neutral
+Facebook,FA0258,Available in Quetta?,0.0,Neutral
+Facebook,FA0259,"Just ordered the MouthPad, can't wait 🔥",-0.1877,Negative
+Facebook,FA0260,Does it come in black?,0.0,Neutral
+Facebook,FA0261,Super happy with my order,0.8225,Positive
+Facebook,FA0262,Same price in stores?,0.0,Neutral
+Facebook,FA0263,Finally something new and exciting,0.4939,Positive
+Facebook,FA0264,This is so fun to watch,0.6418,Positive
+Facebook,FA0265,This is so fun to watch,0.6418,Positive
+Facebook,FA0266,What size is it,0.0,Neutral
+Facebook,FA0267,Way too expensive for what it is,0.0,Neutral
+Facebook,FA0268,"Ordered a month ago and still waiting, terrible service",-0.4767,Negative
+Facebook,FA0269,DM me the details,0.0,Neutral
+Facebook,FA0270,"Bought two, worth every rupee",0.2263,Positive
+Facebook,FA0271,Does it come in black?,0.0,Neutral
+Facebook,FA0272,Need this robot hand in my life 😍,0.7351,Positive
+Facebook,FA0273,Is there a warranty on the camera rig?,-0.128,Negative
+Facebook,FA0274,Can't stop watching this ad haha,0.5248,Positive
+Facebook,FA0275,Can I order this from Lahore,0.0,Neutral
+Facebook,FA0276,Looks like a scam,-0.296,Negative
+Facebook,FA0277,Finally something new and exciting,0.4939,Positive
+Facebook,FA0278,Does it come in black?,0.0,Neutral
+Facebook,FA0279,Nobody needs a drone,0.0,Neutral
+Facebook,FA0280,Which colours are there?,0.0,Neutral
+Facebook,FA0281,Available in Karachi?,0.0,Neutral
+Facebook,FA0282,The robot hand looks incredible,0.4939,Positive
+Facebook,FA0283,Stop showing me this ad,-0.296,Negative
+Facebook,FA0284,The smart guitar looks cheap and fragile,0.4019,Positive
+Facebook,FA0285,This drone is a waste of money,-0.4215,Negative
+Facebook,FA0286,Overpriced and disappointing,-0.4939,Negative
+Facebook,FA0287,Got mine last week and it's amazing,0.5859,Positive
+Facebook,FA0288,Available in Rawalpindi?,0.0,Neutral
+Facebook,FA0289,Can't stop watching this ad haha,0.5248,Positive
+Facebook,FA0290,"Just ordered the camera rig, can't wait 🔥",-0.3049,Negative
+Facebook,FA0291,Price?,0.0,Neutral
+Facebook,FA0292,Finally something new and exciting,0.4939,Positive
+Facebook,FA0293,My brother has the drone and he loves it,0.5719,Positive
+Facebook,FA0294,Can I order this from Quetta,0.0,Neutral
+Facebook,FA0295,Got mine last week and it's amazing,0.5859,Positive
+Facebook,FA0296,Same price in stores?,0.0,Neutral
+Facebook,FA0297,Super happy with my order,0.8225,Positive
+Facebook,FA0298,Honestly impressive tech,0.743,Positive
+Facebook,FA0299,Battery life looks bad,-0.5423,Negative
+Facebook,FA0300,Best gadget ad I've seen all week,0.6369,Positive
+Facebook,FA0301,Can't stop watching this ad haha,0.5248,Positive
+Facebook,FA0302,Is cash on delivery an option?,0.0,Neutral
+Facebook,FA0303,Finally something new and exciting,0.4939,Positive
+Facebook,FA0304,Worst customer support ever,-0.34,Negative
+Facebook,FA0305,Stop showing me this ad,-0.296,Negative
+Facebook,FA0306,This is actually so cool,0.4572,Positive
+Facebook,FA0307,Mine broke after two days,-0.4215,Negative
+Facebook,FA0308,Best gadget ad I've seen all week,0.6369,Positive
+Facebook,FA0309,Got mine last week and it's amazing,0.5859,Positive
+Facebook,FA0310,How much is the MouthPad in Pakistan?,0.0,Neutral
+Facebook,FA0311,Wow this is genius,0.5859,Positive
+Facebook,FA0312,Is cash on delivery an option?,0.0,Neutral
+Facebook,FA0313,"Just ordered the smart guitar, can't wait 🔥",0.2406,Positive
+Facebook,FA0314,Take my money already,0.0,Neutral
+Facebook,FA0315,Wow this is genius,0.5859,Positive
+Facebook,FA0316,"Bought two, worth every rupee",0.2263,Positive
+Facebook,FA0317,Which colours are there?,0.0,Neutral
+Facebook,FA0318,What size is it,0.0,Neutral
+Facebook,FA0319,Love this drone!,0.6696,Positive
+Facebook,FA0320,The camera rig looks incredible,-0.128,Negative
+Facebook,FA0321,Looks like a scam,-0.296,Negative
+Facebook,FA0322,Price?,0.0,Neutral
+Facebook,FA0323,Battery life looks bad,-0.5423,Negative
+Facebook,FA0324,How much is the solar hat in Pakistan?,0.0,Neutral
+Facebook,FA0325,Best gadget ad I've seen all week,0.6369,Positive
+Facebook,FA0326,Price?,0.0,Neutral
+Facebook,FA0327,Nobody needs a robot hand,0.4939,Positive
+Facebook,FA0328,Price?,0.0,Neutral
+Facebook,FA0329,"Great quality, fast delivery to Islamabad",0.6249,Positive
+Facebook,FA0330,When does the camera rig launch?,-0.128,Negative
+Facebook,FA0331,Is delivery available in Faisalabad?,0.0,Neutral
+Facebook,FA0332,Fake reviews everywhere,-0.4767,Negative
+Facebook,FA0333,Can I order this from Faisalabad,0.0,Neutral
+Facebook,FA0334,Can I order this from Rawalpindi,0.0,Neutral
+Facebook,FA0335,When does the solar hat launch?,0.0,Neutral
+Facebook,FA0336,Take my money already,0.0,Neutral
+Facebook,FA0337,Love this drone!,0.6696,Positive
+Facebook,FA0338,The MouthPad looks incredible,0.0,Neutral
+Facebook,FA0339,Available in Multan?,0.0,Neutral
+Facebook,FA0340,Battery life looks bad,-0.5423,Negative
+Facebook,FA0341,What is the battery capacity?,0.0,Neutral
+Facebook,FA0342,Fake reviews everywhere,-0.4767,Negative
+Facebook,FA0343,"Perfect gift idea, thanks NovaTech",0.8591,Positive
+Facebook,FA0344,The MouthPad looks cheap and fragile,0.0,Neutral
+Facebook,FA0345,"Bought two, worth every rupee",0.2263,Positive
+Facebook,FA0346,This is actually so cool,0.4572,Positive
+Facebook,FA0347,"Great quality, fast delivery to Quetta",0.6249,Positive
+Facebook,FA0348,Looks like a scam,-0.296,Negative
+Facebook,FA0349,When does the MouthPad launch?,0.0,Neutral
+Facebook,FA0350,The solar hat looks incredible,0.0,Neutral
+Facebook,FA0351,Super happy with my order,0.8225,Positive
+Facebook,FA0352,Another useless gadget,-0.4215,Negative
+Facebook,FA0353,Honestly impressive tech,0.743,Positive
+Facebook,FA0354,Best gadget ad I've seen all week,0.6369,Positive
+Facebook,FA0355,Honestly impressive tech,0.743,Positive
+Facebook,FA0356,Finally something new and exciting,0.4939,Positive
+Facebook,FA0357,Honestly impressive tech,0.743,Positive
+Facebook,FA0358,Need this robot hand in my life 😍,0.7351,Positive
+Facebook,FA0359,The AI glasses looks incredible,0.0,Neutral
+Facebook,FA0360,Love this camera rig!,0.6114,Positive
+Facebook,FA0361,Is delivery available in Islamabad?,0.0,Neutral
+Facebook,FA0362,Same price in stores?,0.0,Neutral
+Facebook,FA0363,This drone is a waste of money,-0.4215,Negative
+Facebook,FA0364,Another useless gadget,-0.4215,Negative
+Facebook,FA0365,Another useless gadget,-0.4215,Negative
+Facebook,FA0366,The drone looks incredible,0.0,Neutral
+Facebook,FA0367,DM me the details,0.0,Neutral
+Facebook,FA0368,Is delivery available in Peshawar?,0.0,Neutral
+Facebook,FA0369,Best gadget ad I've seen all week,0.6369,Positive
+Facebook,FA0370,Available in Peshawar?,0.0,Neutral
+Facebook,FA0371,Fake reviews everywhere,-0.4767,Negative
+Facebook,FA0372,This is so fun to watch,0.6418,Positive
+Facebook,FA0373,Is there a warranty on the solar hat?,0.0,Neutral
+Facebook,FA0374,Take my money already,0.0,Neutral
+Facebook,FA0375,Need this AI glasses in my life 😍,0.4588,Positive
+Facebook,FA0376,Way too expensive for what it is,0.0,Neutral
+Facebook,FA0377,Way too expensive for what it is,0.0,Neutral
+Facebook,FA0378,"Great quality, fast delivery to Peshawar",0.6249,Positive
+Facebook,FA0379,"Bought two, worth every rupee",0.2263,Positive
+Facebook,FA0380,Got mine last week and it's amazing,0.5859,Positive
+Facebook,FA0381,Got mine last week and it's amazing,0.5859,Positive
+Facebook,FA0382,This is so fun to watch,0.6418,Positive
+Facebook,FA0383,Worst customer support ever,-0.34,Negative
+Facebook,FA0384,DM me the details,0.0,Neutral
+Facebook,FA0385,This is actually so cool,0.4572,Positive
+Facebook,FA0386,Price?,0.0,Neutral
+Facebook,FA0387,How much is the robot hand in Pakistan?,0.4939,Positive
+Facebook,FA0388,Same price in stores?,0.0,Neutral
+Facebook,FA0389,What size is it,0.0,Neutral
+Facebook,FA0390,Way too expensive for what it is,0.0,Neutral
+Facebook,FA0391,Battery life looks bad,-0.5423,Negative
+Facebook,FA0392,Wow this is genius,0.5859,Positive
+Facebook,FA0393,This is so fun to watch,0.6418,Positive
+Facebook,FA0394,"Perfect gift idea, thanks NovaTech",0.8591,Positive
+Facebook,FA0395,How much is the solar hat in Pakistan?,0.0,Neutral
+Facebook,FA0396,"Great quality, fast delivery to Rawalpindi",0.6249,Positive
+Facebook,FA0397,Worst customer support ever,-0.34,Negative
+Facebook,FA0398,"Bought two, worth every rupee",0.2263,Positive
+Facebook,FA0399,Way too expensive for what it is,0.0,Neutral
+Facebook,FA0400,Love this drone!,0.6696,Positive
+TikTok,TI0401,What size is it,0.0,Neutral
+TikTok,TI0402,This is actually so cool,0.4572,Positive
+TikTok,TI0403,Another useless gadget,-0.4215,Negative
+TikTok,TI0404,"Just ordered the drone, can't wait 🔥",-0.1877,Negative
+TikTok,TI0405,Need this smart guitar in my life 😍,0.6908,Positive
+TikTok,TI0406,Finally something new and exciting,0.4939,Positive
+TikTok,TI0407,Finally something new and exciting,0.4939,Positive
+TikTok,TI0408,Can't stop watching this ad haha,0.5248,Positive
+TikTok,TI0409,Super happy with my order,0.8225,Positive
+TikTok,TI0410,Fake reviews everywhere,-0.4767,Negative
+TikTok,TI0411,Honestly impressive tech,0.743,Positive
+TikTok,TI0412,"Bought two, worth every rupee",0.2263,Positive
+TikTok,TI0413,Mine broke after two days,-0.4215,Negative
+TikTok,TI0414,Looks like a scam,-0.296,Negative
+TikTok,TI0415,Super happy with my order,0.8225,Positive
+TikTok,TI0416,When does the MouthPad launch?,0.0,Neutral
+TikTok,TI0417,My brother has the AI glasses and he loves it,0.5719,Positive
+TikTok,TI0418,Finally something new and exciting,0.4939,Positive
+TikTok,TI0419,Worst customer support ever,-0.34,Negative
+TikTok,TI0420,Love this MouthPad!,0.6696,Positive
+TikTok,TI0421,Mine broke after two days,-0.4215,Negative
+TikTok,TI0422,This is so fun to watch,0.6418,Positive
+TikTok,TI0423,Can't stop watching this ad haha,0.5248,Positive
+TikTok,TI0424,Take my money already,0.0,Neutral
+TikTok,TI0425,Super happy with my order,0.8225,Positive
+TikTok,TI0426,Take my money already,0.0,Neutral
+TikTok,TI0427,Available in Karachi?,0.0,Neutral
+TikTok,TI0428,How much is the AI glasses in Pakistan?,0.0,Neutral
+TikTok,TI0429,Looks like a scam,-0.296,Negative
+TikTok,TI0430,Looks like a scam,-0.296,Negative
+TikTok,TI0431,Take my money already,0.0,Neutral
+TikTok,TI0432,Is delivery available in Islamabad?,0.0,Neutral
+TikTok,TI0433,"Bought two, worth every rupee",0.2263,Positive
+TikTok,TI0434,Super happy with my order,0.8225,Positive
+TikTok,TI0435,What size is it,0.0,Neutral
+TikTok,TI0436,Can't stop watching this ad haha,0.5248,Positive
+TikTok,TI0437,Need this solar hat in my life 😍,0.4588,Positive
+TikTok,TI0438,Need this smart guitar in my life 😍,0.6908,Positive
+TikTok,TI0439,This AI glasses is a waste of money,-0.4215,Negative
+TikTok,TI0440,"Great quality, fast delivery to Quetta",0.6249,Positive
+TikTok,TI0441,Overpriced and disappointing,-0.4939,Negative
+TikTok,TI0442,"Just ordered the camera rig, can't wait 🔥",-0.3049,Negative
+TikTok,TI0443,"Just ordered the drone, can't wait 🔥",-0.1877,Negative
+TikTok,TI0444,Can't stop watching this ad haha,0.5248,Positive
+TikTok,TI0445,Take my money already,0.0,Neutral
+TikTok,TI0446,Stop showing me this ad,-0.296,Negative
+TikTok,TI0447,Love this solar hat!,0.6696,Positive
+TikTok,TI0448,"Ordered a month ago and still waiting, terrible service",-0.4767,Negative
+TikTok,TI0449,Which colours are there?,0.0,Neutral
+TikTok,TI0450,The MouthPad looks cheap and fragile,0.0,Neutral
+TikTok,TI0451,Is delivery available in Rawalpindi?,0.0,Neutral
+TikTok,TI0452,Way too expensive for what it is,0.0,Neutral
+TikTok,TI0453,Is there a warranty on the camera rig?,-0.128,Negative
+TikTok,TI0454,"Bought two, worth every rupee",0.2263,Positive
+TikTok,TI0455,DM me the details,0.0,Neutral
+TikTok,TI0456,Is delivery available in Multan?,0.0,Neutral
+TikTok,TI0457,Link?,0.0,Neutral
+TikTok,TI0458,Which colours are there?,0.0,Neutral
+TikTok,TI0459,Is delivery available in Quetta?,0.0,Neutral
+TikTok,TI0460,The camera rig looks incredible,-0.128,Negative
+TikTok,TI0461,Love this camera rig!,0.6114,Positive
+TikTok,TI0462,Stop showing me this ad,-0.296,Negative
+TikTok,TI0463,The solar hat looks incredible,0.0,Neutral
+TikTok,TI0464,Another useless gadget,-0.4215,Negative
+TikTok,TI0465,Same price in stores?,0.0,Neutral
+TikTok,TI0466,Way too expensive for what it is,0.0,Neutral
+TikTok,TI0467,"Great quality, fast delivery to Multan",0.6249,Positive
+TikTok,TI0468,Need this robot hand in my life 😍,0.7351,Positive
+TikTok,TI0469,"Bought two, worth every rupee",0.2263,Positive
+TikTok,TI0470,This is actually so cool,0.4572,Positive
+TikTok,TI0471,Can't stop watching this ad haha,0.5248,Positive
+TikTok,TI0472,Way too expensive for what it is,0.0,Neutral
+TikTok,TI0473,Love this MouthPad!,0.6696,Positive
+TikTok,TI0474,Overpriced and disappointing,-0.4939,Negative
+TikTok,TI0475,The solar hat looks incredible,0.0,Neutral
+TikTok,TI0476,"Just ordered the AI glasses, can't wait 🔥",-0.1877,Negative
+TikTok,TI0477,"Great quality, fast delivery to Islamabad",0.6249,Positive
+TikTok,TI0478,Is delivery available in Rawalpindi?,0.0,Neutral
+TikTok,TI0479,This is actually so cool,0.4572,Positive
+TikTok,TI0480,Overpriced and disappointing,-0.4939,Negative
+TikTok,TI0481,Available in Multan?,0.0,Neutral
+TikTok,TI0482,Can't stop watching this ad haha,0.5248,Positive
+TikTok,TI0483,Wow this is genius,0.5859,Positive
+TikTok,TI0484,Way too expensive for what it is,0.0,Neutral
+TikTok,TI0485,The AI glasses looks incredible,0.0,Neutral
+TikTok,TI0486,Overpriced and disappointing,-0.4939,Negative
+TikTok,TI0487,Stop showing me this ad,-0.296,Negative
+TikTok,TI0488,Super happy with my order,0.8225,Positive
+TikTok,TI0489,This is actually so cool,0.4572,Positive
+TikTok,TI0490,This camera rig is a waste of money,-0.5106,Negative
+TikTok,TI0491,This solar hat is a waste of money,-0.4215,Negative
+TikTok,TI0492,Can't stop watching this ad haha,0.5248,Positive
+TikTok,TI0493,Wow this is genius,0.5859,Positive
+TikTok,TI0494,Worst customer support ever,-0.34,Negative
+TikTok,TI0495,Does it come in black?,0.0,Neutral
+TikTok,TI0496,Mine broke after two days,-0.4215,Negative
+TikTok,TI0497,"Just ordered the drone, can't wait 🔥",-0.1877,Negative
+TikTok,TI0498,Looks like a scam,-0.296,Negative
+TikTok,TI0499,"Great quality, fast delivery to Quetta",0.6249,Positive
+TikTok,TI0500,Can I order this from Peshawar,0.0,Neutral
+TikTok,TI0501,Take my money already,0.0,Neutral
+TikTok,TI0502,Is cash on delivery an option?,0.0,Neutral
+TikTok,TI0503,Super happy with my order,0.8225,Positive
+TikTok,TI0504,Honestly impressive tech,0.743,Positive
+TikTok,TI0505,Fake reviews everywhere,-0.4767,Negative
+TikTok,TI0506,"Just ordered the AI glasses, can't wait 🔥",-0.1877,Negative
+TikTok,TI0507,This is actually so cool,0.4572,Positive
+TikTok,TI0508,Love this drone!,0.6696,Positive
+TikTok,TI0509,Wow this is genius,0.5859,Positive
+TikTok,TI0510,Super happy with my order,0.8225,Positive
+TikTok,TI0511,Super happy with my order,0.8225,Positive
+TikTok,TI0512,DM me the details,0.0,Neutral
+TikTok,TI0513,This is actually so cool,0.4572,Positive
+TikTok,TI0514,This is so fun to watch,0.6418,Positive
+TikTok,TI0515,Stop showing me this ad,-0.296,Negative
+TikTok,TI0516,This is actually so cool,0.4572,Positive
+TikTok,TI0517,Does it come in black?,0.0,Neutral
+TikTok,TI0518,"Great quality, fast delivery to Rawalpindi",0.6249,Positive
+TikTok,TI0519,Is cash on delivery an option?,0.0,Neutral
+TikTok,TI0520,Is cash on delivery an option?,0.0,Neutral
+TikTok,TI0521,Available in Multan?,0.0,Neutral
+TikTok,TI0522,Overpriced and disappointing,-0.4939,Negative
+TikTok,TI0523,This MouthPad is a waste of money,-0.4215,Negative
+TikTok,TI0524,Can I order this from Quetta,0.0,Neutral
+TikTok,TI0525,The smart guitar looks cheap and fragile,0.4019,Positive
+TikTok,TI0526,Worst customer support ever,-0.34,Negative
+TikTok,TI0527,Link?,0.0,Neutral
+TikTok,TI0528,Overpriced and disappointing,-0.4939,Negative
+TikTok,TI0529,The robot hand looks incredible,0.4939,Positive
+TikTok,TI0530,Available in Lahore?,0.0,Neutral
+TikTok,TI0531,This is so fun to watch,0.6418,Positive
+TikTok,TI0532,Is cash on delivery an option?,0.0,Neutral
+TikTok,TI0533,"Just ordered the MouthPad, can't wait 🔥",-0.1877,Negative
+TikTok,TI0534,Wow this is genius,0.5859,Positive
+TikTok,TI0535,Which colours are there?,0.0,Neutral
+TikTok,TI0536,What is the battery capacity?,0.0,Neutral
+TikTok,TI0537,This is actually so cool,0.4572,Positive
+TikTok,TI0538,This drone is a waste of money,-0.4215,Negative
+TikTok,TI0539,Price?,0.0,Neutral
+TikTok,TI0540,"Just ordered the drone, can't wait 🔥",-0.1877,Negative
+TikTok,TI0541,DM me the details,0.0,Neutral
+TikTok,TI0542,Got mine last week and it's amazing,0.5859,Positive
+TikTok,TI0543,Honestly impressive tech,0.743,Positive
+TikTok,TI0544,Fake reviews everywhere,-0.4767,Negative
+TikTok,TI0545,Wow this is genius,0.5859,Positive
+TikTok,TI0546,Overpriced and disappointing,-0.4939,Negative
+TikTok,TI0547,The smart guitar looks incredible,0.4019,Positive
+TikTok,TI0548,What size is it,0.0,Neutral
+TikTok,TI0549,Is cash on delivery an option?,0.0,Neutral
+TikTok,TI0550,Worst customer support ever,-0.34,Negative
+TikTok,TI0551,The drone looks incredible,0.0,Neutral
+TikTok,TI0552,Battery life looks bad,-0.5423,Negative
+TikTok,TI0553,Take my money already,0.0,Neutral
+TikTok,TI0554,Nobody needs a solar hat,0.0,Neutral
+TikTok,TI0555,"Just ordered the camera rig, can't wait 🔥",-0.3049,Negative
+TikTok,TI0556,Need this solar hat in my life 😍,0.4588,Positive
+TikTok,TI0557,Best gadget ad I've seen all week,0.6369,Positive
+TikTok,TI0558,Is cash on delivery an option?,0.0,Neutral
+TikTok,TI0559,DM me the details,0.0,Neutral
+TikTok,TI0560,"Just ordered the smart guitar, can't wait 🔥",0.2406,Positive
+TikTok,TI0561,Nobody needs a drone,0.0,Neutral
+TikTok,TI0562,"Great quality, fast delivery to Islamabad",0.6249,Positive
+TikTok,TI0563,Can't stop watching this ad haha,0.5248,Positive
+TikTok,TI0564,Nobody needs a robot hand,0.4939,Positive
+TikTok,TI0565,Finally something new and exciting,0.4939,Positive
+TikTok,TI0566,Worst customer support ever,-0.34,Negative
+TikTok,TI0567,Take my money already,0.0,Neutral
+TikTok,TI0568,Which colours are there?,0.0,Neutral
+TikTok,TI0569,"Great quality, fast delivery to Karachi",0.6249,Positive
+TikTok,TI0570,Honestly impressive tech,0.743,Positive
+TikTok,TI0571,"Perfect gift idea, thanks NovaTech",0.8591,Positive
+TikTok,TI0572,Take my money already,0.0,Neutral
+TikTok,TI0573,The smart guitar looks incredible,0.4019,Positive
+TikTok,TI0574,Best gadget ad I've seen all week,0.6369,Positive
+TikTok,TI0575,Is delivery available in Multan?,0.0,Neutral
+TikTok,TI0576,"Bought two, worth every rupee",0.2263,Positive
+TikTok,TI0577,The AI glasses looks cheap and fragile,0.0,Neutral
+TikTok,TI0578,Got mine last week and it's amazing,0.5859,Positive
+TikTok,TI0579,"Ordered a month ago and still waiting, terrible service",-0.4767,Negative
+TikTok,TI0580,What is the battery capacity?,0.0,Neutral
+TikTok,TI0581,Got mine last week and it's amazing,0.5859,Positive
+TikTok,TI0582,"Perfect gift idea, thanks NovaTech",0.8591,Positive
+TikTok,TI0583,What is the battery capacity?,0.0,Neutral
+TikTok,TI0584,"Bought two, worth every rupee",0.2263,Positive
+TikTok,TI0585,Super happy with my order,0.8225,Positive
+TikTok,TI0586,"Perfect gift idea, thanks NovaTech",0.8591,Positive
+TikTok,TI0587,Battery life looks bad,-0.5423,Negative
+TikTok,TI0588,Got mine last week and it's amazing,0.5859,Positive
+TikTok,TI0589,Way too expensive for what it is,0.0,Neutral
+TikTok,TI0590,Does it come in black?,0.0,Neutral
+TikTok,TI0591,Wow this is genius,0.5859,Positive
+TikTok,TI0592,Need this robot hand in my life 😍,0.7351,Positive
+TikTok,TI0593,Available in Islamabad?,0.0,Neutral
+TikTok,TI0594,Is there a warranty on the solar hat?,0.0,Neutral
+TikTok,TI0595,Super happy with my order,0.8225,Positive
+TikTok,TI0596,Which colours are there?,0.0,Neutral
+TikTok,TI0597,"Bought two, worth every rupee",0.2263,Positive
+TikTok,TI0598,Best gadget ad I've seen all week,0.6369,Positive
+TikTok,TI0599,"Just ordered the drone, can't wait 🔥",-0.1877,Negative
+TikTok,TI0600,Honestly impressive tech,0.743,Positive
+YouTube,UgyWaoYMFFP5L2Tchcd4AaABAg,0:45 Just left the poor guy with half a haircut 😂,-0.1531,Negative
+YouTube,UgyOHJY7cvb1wsyTSFR4AaABAg,The iPhone footage was so much better? 😂,0.7133,Positive
+YouTube,Ugx8MQQVFfAerjD3RYR4AaABAg,"The hat is the ultimate zombie apocalypse tool lmao 40% in 2 hours means you can essentially make your phone last forever with a little bit of care (considering its not always going to stay in direct sunlight etc etc), its genuinely so cool",0.8698,Positive
+YouTube,Ugw-wJwBpXBufZoTogd4AaABAg,"The Mouthpad at first seems ridiculous, but then you think about quadriplegics and other people with disabilities. and the freedom it can give those who are born without arms or hands or have muscular issues etc... and it's brilliant.",0.9052,Positive
+YouTube,Ugyv_qX2rpspOjs9wW14AaABAg,So many solutions in search of a problem.,-0.1832,Negative
+YouTube,UgyDQn6rsrUQuowud7J4AaABAg,Surprised the Balmuda toaster wasn't in here with its futuristic bread taste!,0.2942,Positive
+YouTube,UgzpJVvGWlbXKtmByCV4AaABAg,5:27 definitely prefer the iphone here,0.4019,Positive
+YouTube,Ugxku75LBkfsPt9LeHx4AaABAg,"I think Arun should emphasize that most of these ""futuristic"" technologies are designed for people with disabilities. They are not designed to be convenient for you, but for disabled people to use and adapt to their daily needs",0.0,Neutral
+YouTube,UgyD_N4_h32a1INlkN94AaABAg,The mouth trackpad was crazy!!! (it will be good for ppl that can't use their hands),0.6103,Positive
+YouTube,UgzBbcnR09GjZCBDZyF4AaABAg,"Ngl, as a bassist and sometimes guitarist, I can speak for a lot of musicians when I say, almost nobody likes these electronic instruments. Electronic drum kits are actually cool because they are very convenient given the nature of drums. Electronic pianos work really well, very convenient and replicate the sound nearly if not spot on, synths have their place, and electronic wind instruments are great for practice. I get it, they (electronic guitars) are for fun and not for serious musicians, but honestly, even if you are playing instruments for casual fun, you will legitimately feel more gratified and satisfied learning the actual instrument. Musical instruments are things that will probably never change, or at least barely will, in their basic functionality. A lot of them haven't even changed much from the past.
+
+Edit: I'm talking specifically about the electronic guitar. I've already made the adjustment in my earlier statement. A lot of electronic instruments are cool and genuinely worth it because of the convenience they have and that they produce the real sounds while still maintaining a lot of original functionally. 
+
+My issue is that the electronic guitar is made and marketed to be something that it is really not, and cost wise in a lot of cases, is genuinely not even worth it, even as a gimmick. Why would I justify spending money getting a digital guitar that has piano sounds, if I can just get a digital piano lol, even for cheap. I wish these type of guitars aren't marketed as alternatives because they might look like guitars but functionally, they are not. It's only worth it if you genuinely do not have the time to learn a real thing or you don't see yourself advancing musically",0.9931,Positive
+YouTube,UgwWcrF67aV2vkdG6iF4AaABAg,24:20 image your dog takes a dump and this robot vacuum is tryna grab it while it gets everywhere 😭,-0.0258,Neutral
+YouTube,UgwH9UnK-hUapkLwTDR4AaABAg,17:20 cleaning fluid?? 😂😂Ain't it water,0.6553,Positive
+YouTube,UgyvaQ8DfEMmDV7vjzt4AaABAg,10:31 Human will soon need thermal paste 😂,0.3612,Positive
+YouTube,Ugzd-pPwiXxVDgL-OEJ4AaABAg,The iPhone looks much better than the camera! 😅,0.69,Positive
+YouTube,UgwbL-yh61Q86XPljRh4AaABAg,5:22 To be fair the iphone looked a lot better,0.6369,Positive
+YouTube,UgytiMpl3mYpc32hPQd4AaABAg,I think arun needs to emphasise that most of these “futuristic” techs are made for people with disabilities. They are not made convenience for you but convenience enough for disabled people to use and adapt to everyday needs,0.0,Neutral
+YouTube,Ugy8sSdTTwnzHExoXel4AaABAg,19:26 a mouthpad seems like one of the best accessibility devices ever I’m sure there are thousands that needs this (edit : this is the original comment the other one that says the same thing is a bot posted 7 hours later),0.8834,Positive
+YouTube,Ugw2s9JGQT1qTwQfV3x4AaABAg,5:16 I think most people would still prefer the iPhone look. The camera seems to have issues with focus,0.0,Neutral
+YouTube,UgxAnn_a1WGzbVdwVu94AaABAg,"12:27 ""DO ME"" is crazy work😭",0.4588,Positive
+YouTube,UgxODPs8YNHotiqyYIR4AaABAg,21:50 ngl I thought this was confusing to be on the list but it ended up being the coolest thing in the video……,-0.1154,Negative
+YouTube,UgzYD2_rvVVYOyIq7Bh4AaABAg,"ok that drone camera is definitely cool, useful for those who films videos by themselves",0.8442,Positive
+YouTube,Ugw_uoevldL00O3uFdB4AaABAg,21:45 cameraman they coming for your jobs next 😂,0.3612,Positive
+YouTube,UgySTIl1yMKmjpKM-Tx4AaABAg,21:53 camera man thinking of his life now,0.0,Neutral
+YouTube,UgyvKeoQ5dexnZZ_pNh4AaABAg,The Lydia Deets solar charging hat is a great gift idea for that special someone in your life.,0.8658,Positive
+YouTube,UgzAE9x4ABqvIrrdM-R4AaABAg,13:31 what r u wearing bro😭😂😂,0.7579,Positive
+YouTube,Ugzo_B9cK3aaekTF9p54AaABAg,06:06 even AI easily understood that short under a leather jacket is absolutely bad decision brother,-0.3384,Negative
+YouTube,UgxOte_701e6rAyG3tN4AaABAg,5:26 the iPhone camera footage looked better to be honest...,0.4404,Positive
+YouTube,Ugw2zu4JtamsIHSdOKh4AaABAg,Beating minecraft with ur mouth or head would go as insane gaming video,-0.128,Negative
+YouTube,UgxczCZofeZikZXOQIV4AaABAg,20:36 Every camera he tests looks such bad quality when Mrwhosetheboss goes back to his main camera😭💔,-0.6249,Negative
+YouTube,UgwlDiBjn1_xvhsxcFV4AaABAg,11:25 If you wear this and went to public people might side eye you for the worst possible misunderstanding lol 🤣😂🤣,0.34,Positive
+YouTube,UgxLwOutX8azcmB_WHl4AaABAg,Who tf needs an AI toothbrush.,0.0,Neutral
+YouTube,Ugz00fb5gIaX4BI4bnZ4AaABAg,Going from a camera that FLIES AROUND AND FOLLOWS YOU EVERYWHERE to a vacuum that puts your shoes away doesn't quite compare. lol,-0.3691,Negative
+YouTube,UgzyLGM9FwcBxsPk6ZZ4AaABAg,8:03 let’s be real everyone expected Arun to play a different song…,0.34,Positive
+YouTube,UgzdypWaXusP0wSL1ih4AaABAg,"Honestly; the mini PC is a really cool concept, and you'd potentially expect It to be a display of opportunity for future companies, but only time could tell how the innovation may work.",0.7962,Positive
+YouTube,UgxhBj1RqbmIUFY8M0V4AaABAg,The amount of anime fight type scenes u can do with this camera is insane lol 21:08,0.4019,Positive
+YouTube,Ugx8NEjXMBxwBSZQ8xp4AaABAg,Mouthpad mouse is probably the most innovative idea here,0.4927,Positive
+YouTube,UgyOIXjI4UYjpfXV1LJ4AaABAg,3:37 Ayo yo where is your pants at ?,0.0,Neutral
+YouTube,UgyviUaOqMn30yGcckN4AaABAg,Man that camera drone thing is just soo useful,0.4404,Positive
+YouTube,Ugz-o_mw1Tjnn4pr_et4AaABAg,Got me crying laughing at the “massage” products,0.0258,Neutral
+YouTube,Ugytg0jj-6Gju62XItl4AaABAg,19:48 petition for Arun to beat minecraft using the hands free touchpad,0.5106,Positive
+YouTube,UgykG7z-ekITqHWOPa94AaABAg,13:50 hmm u already know what some people are gonna use that for lmao,0.5994,Positive
+YouTube,UgxPiqQviVNRwM73sil4AaABAg,"That figure you cited about hats absorbing heat varies greatly depending on color. 
+Sounds right if your hat is black, but if your hat was white, those numbers would flip. 
+White reflects like 90% of light and therefore heat.
+Touch a white car in summer then touch a black car. 
+Miles of difference there.",0.5023,Positive
+YouTube,Ugzcxcbz0en3_qkY44F4AaABAg,12:08 I just listened to the video and switched back from another tab. My jaw dropped at what he was unpacking... or rather packing 😂,0.3612,Positive
+YouTube,UgwTnC1PA-zDRlDIYuF4AaABAg,19:22 I would love to see someone try playing an fps game with the gyro sensors.,0.7184,Positive
+YouTube,UgzUMi4PIV0-VW72eMl4AaABAg,don't leave my boy josh like that 😭,0.6307,Positive
+YouTube,UgwA-8Y879cpEJkGvIx4AaABAg,"The mouthpad, for someone paralyzed would be completely amazing, because if not, paying 1400 dollars for a mouse? No way!",0.4914,Positive
+YouTube,UgzsRF2mE5S6DU9vUhJ4AaABAg,0:43 you just destroyed this mans aura and call it a success😂😂,0.6705,Positive
+YouTube,Ugyh69GedW5qlj1mgzB4AaABAg,14:16 would be of great use if it was a little smaller? 😂,0.7447,Positive
+YouTube,UgxLAYaLGc9Le32cuMB4AaABAg,That hat charging the phone was a brilliant audience retention hack ngl 🤣,0.743,Positive
+YouTube,Ugw_WUt4V0j-fCVxxA14AaABAg,"Now do a video, tools to survive apocalypse",0.0,Neutral
+YouTube,Ugwu6KiKH2r9PwN1Sm14AaABAg,Dude those clippers are sick.,0.3612,Positive
+YouTube,UgxyCGiJY6BNNsHsrSl4AaABAg,"5:35 So a bad camera with no built in display. Sign me up....wtf. Many of these stuff feels like some money laundry scam, or scamming investors",-0.8016,Negative
+YouTube,UgzdZgTwaY6RF8tAjYJ4AaABAg,"Watching futuristic tech 🚫
+Watching arun taking care of himself ✅️",0.4939,Positive
+YouTube,UgwdDB0NEH_dKhjfwIt4AaABAg,i love these honest revies which ain't sponsored by the producers whose babies are being assessed,0.8176,Positive
+YouTube,Ugy-68zo_59Bmnwkgpl4AaABAg,"At 8:13, missed a chance to rickroll us",-0.0516,Negative
+YouTube,Ugz8A4HfsSlD_junabF4AaABAg,the mouthpad is a great idea for people with limited or no hand/arm mobility,0.25,Positive
+YouTube,UgzU0m2SIXdMcyIcOSx4AaABAg,"I think it was Arun in a video from like 6 years ago that said
+AI is becoming the new buzz word for future tech",0.3612,Positive
+YouTube,UgxCPIP5cLztvSBj7pF4AaABAg,Those slides actually look like such a good product,0.6597,Positive
+YouTube,UgwkPhcgkE7j0ZM8-n94AaABAg,23:38 u could steal a diamond disguising as a statue,-0.4767,Negative
+YouTube,UgxCq5c8xyY_mAN3SzR4AaABAg,14:00 yes sure we're gonna use it on legs 😅😂,0.8402,Positive
+YouTube,UgznaGVtSQDm-vFHNjl4AaABAg,6:00 so.. they added ai.. why not just buy an actual camera at that price ;-;,0.0,Neutral
+YouTube,UgyBcnkwIg-VFu-2NuZ4AaABAg,That tongue pad would be great for accessibility needs.,0.6249,Positive
+YouTube,UgyQutKilEBKV9ka2b94AaABAg,"07:00 after seeing the whole segment, that's a guitar shaped MIDI controller",0.0,Neutral
+YouTube,UgyNnYWy3b5JBbRy-sN4AaABAg,"5:15 dude, the  camera is bad. Like really bad. iPhone is way better.",-0.3818,Negative
+YouTube,Ugwwxcv0RX-7Dmo4SIR4AaABAg,Here already 🔥🔥🔥 let's see the tech we won't buy,0.6124,Positive
+YouTube,Ugyiz4qo2xrNK4kEUQd4AaABAg,15:54  I can't tell you what my mind went through .... Until you said toothbrush 😂😂.,0.6124,Positive
+YouTube,UgzRYc-pWJ4LkjGKKph4AaABAg,"20:42 is this not just a DJI they designed a drone for? Screen flips the same, buttons are the same minus the orange ring",0.0,Neutral
+YouTube,UgzRyYvKFhhb8_jnIaV4AaABAg,That mouth mouse was the best product on there.,0.6369,Positive
+YouTube,UgxyrjrEucJG_yGQonp4AaABAg,4:15 it would be a good idea if they put a built-in projector inside it so u always have a screen,0.4404,Positive
+YouTube,UgzB5gO6sIy_sfQzEC54AaABAg,"Omg i clicked this video mid title change, literally it said ""tech from 2050"" on the videos tab and then ""futuristic tech"" on the actual vid!",0.0,Neutral
+YouTube,Ugxl4kP4NXroc3jEl3p4AaABAg,That drone cam was actually cool,0.3182,Positive
+YouTube,Ugz5CP9o3kBN_ihaYB14AaABAg,20:02 Good for someone who needs their hands free to work on something else while still needing to see and manipulate the screen.,0.7351,Positive
+YouTube,Ugx4l8vOuA1dEWNxCBt4AaABAg,Please give extra salary for the guy in the beginning!,0.3802,Positive
+YouTube,Ugw76cotw0J0IC7d32B4AaABAg,"0:00 Auto-Haircut Clippers
+1:16 Solar Power Hat
+2:14 Khadas Mind Pro Modular PC
+4:44 Kyra Camera
+6:48 LiberLive C2 Stringless Guitar
+9:06 Ember Wave 2
+10:46 Nike HyperSlides
+11:58 RHEOFIT A1 Automatic Foam Roller
+13:36 TheaRobot
+15:47 Dyson CameraJet Toothbrush
+17:41 MouthPad
+20:12 HoverAir Versa
+22:08 Roborock Saros Z70",0.0,Neutral
+YouTube,UgwQcGLa6O4hWHPpo154AaABAg,23:56 hope its owner doesn't leave a random infant lying around 💀💀,0.5644,Positive
+YouTube,UgxmWckJ2YGBHDP6qtR4AaABAg,"23:25 Damn, that reminded me the diamond stealing scene from Dhoom-2 😅",-0.3612,Negative
+YouTube,UgysnEQ8serdMOkFB054AaABAg,These are the type of videos i like,0.3612,Positive
+YouTube,UgyV-jgdXKiSGWrrC0V4AaABAg,My old barber needs that 😭🙏,0.3612,Positive
+YouTube,UgxFntErLl3t-uL32Ux4AaABAg,That cliper was insane!,0.4199,Positive
+YouTube,Ugw6DaP0bjqKLHDuMZt4AaABAg,13:23 the fuck are you wearing 😂,-0.25,Negative
+YouTube,UgwhrVeNgt8CqgVkVr54AaABAg,18:00 This is a dream come true for some people.,0.5859,Positive
+YouTube,UgxUpGUoy06tiH7VQqV4AaABAg,"My sister had expressed that majestically…”these gadgets belong to the world of tomorrow as we thought tomorrow would be, the day before yesterday”",0.0,Neutral
+YouTube,Ugy0JuLDAM85h87ooPV4AaABAg,21:14 A drone with Ai tracking? sounds like a pretty useful tool for winning Wars,0.8126,Positive
+YouTube,UgwSlrrc0oNVi-O2mv54AaABAg,22:08 is clearly from the movie Dhoom 2 😂,0.6369,Positive
+YouTube,UgxiZDBWExCkBW7kk914AaABAg,0:38 I dont like how arun was smiling when he was barbing,0.224,Positive
+YouTube,Ugw9i0uugHFpOZPs3W94AaABAg,14:30 i wonder what would happen if that thing malfunctioned an hydraulic pressed your shin,0.0,Neutral
+YouTube,Ugz1WRSyxfR-cQlHEGZ4AaABAg,Who agrees that we need more videos like this from Arun?,0.5542,Positive
+YouTube,UgwwOxsygwP0DpuV-kF4AaABAg,7:28 i still prefer the cassio dg20 guitar because you actually play the damn thing however you want,-0.0,Neutral
+YouTube,UgzkOylI9__OmwkhdEp4AaABAg,poor guy😭 0:36,-0.1531,Negative
+YouTube,Ugww8PkZwNykyQuiCIh4AaABAg,That back and body massager looks very promising indeed.,0.4576,Positive
+YouTube,UgyUh22mJxr2o4P4iwt4AaABAg,Mouth pad and drone cam is absolutely amazing! I would love to get my hands on that drone!,0.879,Positive
+YouTube,UgxUk6g0tf-FopmP6dF4AaABAg,5:40 the cameras quality didn’t seem that good compared to just Samsung or iPhone’s cameras - only lenses are kind plus point,0.743,Positive
+YouTube,Ugwjnlk4QS3yPAtuebZ4AaABAg,12:45 that looks so uncomfortable 😭,-0.1501,Negative
+YouTube,UgwJ-OwTKcuR-DXuS9B4AaABAg,8:55 “no strings attached type of fun “,0.5106,Positive
+YouTube,UgzTKziJczlIvvnITz54AaABAg,"When I need a break from the news and life, that's the channel I go to.",0.0,Neutral
+YouTube,Ugy5jdAxN0pacWR03bV4AaABAg,"21:16 😂
+Someone’s husband",0.3612,Positive
+YouTube,Ugz-Bf2JJsKOcbDeRa54AaABAg,21:30 Okay that’s really cool,0.5413,Positive
+YouTube,UgwobrSMcSOPS5gUgIR4AaABAg,"2:10 ""The future, the only place where modular tech has ever worked"" Frameworks would like to have a talk to you...",0.3612,Positive
+YouTube,UgxzDBRZahTTNuEaial4AaABAg,"i noticed you forgot to mention how your sponsor LG is spying on people with their futuristic tech, but that part doesnt scare you right cause they paid you?",0.5334,Positive
+YouTube,UgyWcqi_aMlomRnH8Xp4AaABAg,nah that drone thingy was actually so cool😲😲😲,0.8814,Positive
+YouTube,Ugy_1Mu4_ZUqLDN-4H94AaABAg,The graphics card's got  a headphone jack 💀 3:46,0.3612,Positive
+YouTube,UgxBYAtM-ytqU_2-5Ft4AaABAg,"21:39 that's actually a cool product, I can imagine sports youtuber, such as Miniminter, whose gonna be watching this vid fs, doing his football vids in his home field, where a GoPro is attached onto the goal post and this drone is tracking all his movements, while a standalone tripod covers the entire shot in wide view. No cameraman Jon needed😅😂😂",0.765,Positive
+YouTube,UgxOVm_Kz_VF-nCUg7F4AaABAg,"@Mrwhosetheboss where's ur own phone? 😭
+
+U alr passed ur own personal milestone",0.3612,Positive
+YouTube,UgzRBSM0hmSGAPjQU814AaABAg,20:07 me wearing it to the office and making people think i have a major cavity in my teeth,0.0,Neutral
+YouTube,UgyUDoySOxC6GR47SCZ4AaABAg,7:46 WHYY DOOO YOU HAVE UR (PRO) IPHONE ON LOW POWER MODE AT 89%,-0.4278,Negative
+YouTube,UgzvLSYW2t1SZy0qdBx4AaABAg,15:30 It actually takes more than 17 years (2030-2047) to get 42%,0.0,Neutral
+YouTube,UgzVmAZRskHyQBo93zJ4AaABAg,"2:30
+'Em RAM issues causing us headaches 😂",0.3612,Positive
+YouTube,UgzfmR0U30WpdphFHG94AaABAg,"20:20 I and a lot of people have a DJI Neo 2, the full kit costs only 400euros not almost 2000 and it can do the same",0.0,Neutral
+YouTube,UgzFiPYlF4L5PUmYbw94AaABAg,0:18 poor guy holding his breath,-0.4767,Negative
+YouTube,Ugzmg7OX6Skmn1EerJl4AaABAg,"12:50 ""this is either gonna cost physiotherapists their jobs or schmucks like me their backs."" 🤣",0.6124,Positive
+YouTube,UgztRS7KdDNNhiACCCd4AaABAg,So i just watched expensive and totally useless crap for 24 minutes.,-0.7159,Negative
+YouTube,UgzuO2S0FodOgs-CdRN4AaABAg,"12:16 Nope. The word weapon, wasn't, what came to mind, when you unpacked it🤣",0.5248,Positive
+YouTube,Ugy6JN-Qpl_cYdgYUyp4AaABAg,23:31 absolute cinema,0.0,Neutral
+YouTube,UgzDh27CWDDjrhv8w8d4AaABAg,11:56 everyone fixing their posture here,0.0,Neutral
+YouTube,UgyC7DoZxZS9t6uHlK94AaABAg,As a guitar player when I saw the Smart Guitar I died inside.,-0.2263,Negative
+YouTube,UgwxvrmrgcG-aOrp8XR4AaABAg,"The guitar sound wise can be replaced by any free music software or any, even lowest end, synthesizer. It doesn't teach you how to play the instrument so you will still have no sense on how to create certain sounds you want AND it's less productionally useful than even Cakewalk or Garage Band.",0.8785,Positive
+YouTube,Ugz6Y2PmrSRenGMoJC54AaABAg,"Mrwhosetheboss ❌
+
+Mrwhosethegoat ✅",0.0,Neutral
+YouTube,Ugwbgp34zZLvhQTOjUN4AaABAg,That flying drone camera is straight out of a sci-fi movie. Spy masters everywhere are probably rubbing their hands right now. 😄,0.7506,Positive
+YouTube,UgwLWmbvS_pZdXUcxbR4AaABAg,MY grandad raised me to put ice cubes on my wrist to cool down vs fans- Welcome to the 1900s - not 2050-,0.6486,Positive
+YouTube,UgwP4OKNiyC0sEpHbip4AaABAg,The accessibility features that are in the mouthpad is fucking awesome,0.659,Positive
+YouTube,UgyObCerQsGA8U7xd1F4AaABAg,The last robot at 23:32 reminded me of the diamond-stealing scene from Dhoom 2. Hrithik's robot is a reality now!,0.0,Neutral
+YouTube,UgxrPlcFoKD9YT9QmX54AaABAg,14:06 yo arun you good?,0.4404,Positive
+YouTube,UgxQWCU2xxHVSomnymB4AaABAg,I love this future tech video. Hope you continue this series.,0.7964,Positive
+YouTube,Ugx53Y2Im4-9LYPfFUd4AaABAg,9:50 has to be the most sophisticated way I’ve heard someone describe the Peltier effect,0.5984,Positive
+YouTube,UgwdN26UlWeK8QSfCd14AaABAg,"15:25 in case yall wanna skip ahead for the ""hat charger""",0.0,Neutral
+YouTube,UgzESNir9JGwmvjeuBR4AaABAg,9:30 bro is in cyberpunk 😭,0.3612,Positive
+YouTube,UgwthwbL-vnlKkDEGmx4AaABAg,In the future we will be wearing shorts with long sleeve jackets.,0.0,Neutral
+YouTube,UgzrC84mqHaJFrgIffJ4AaABAg,18:28  well I assume it would be refreshingly electrifying to drink water while being handsfree with touchpad 😂,0.5574,Positive
+YouTube,Ugzypa226Rk62OYAxSx4AaABAg,"""The roller becomes the rollee"" LMAO. There's layers to ts shi 😂.",0.7983,Positive
+YouTube,UgyRQ5YvTJumMQzGfeJ4AaABAg,3:08 - Mewheredidthebossgo,0.0,Neutral
+YouTube,UgxguMCwr76V_zsPklB4AaABAg,"We grew up watching futuristic technology in sci-fi movies, dreaming about what the world might look like someday. Now we're actually living in that future, and somehow it's even crazier than we imagined! 😂 The speed technology is evolving is absolutely mind-blowing. Makes you wonder what the next 10 years will bring! 🤙🚀",0.8264,Positive
+YouTube,Ugy9I8zvJCNMGjUlpCB4AaABAg,15:46 They wanna clean inside you??? Huh??? 😅,0.7319,Positive
+YouTube,UgyY89JMi1xMWjpPv594AaABAg,15:55 I saw this ad at town hall station in Sydney,0.0,Neutral
+YouTube,UgyRgJDd6Gd8mxJMUol4AaABAg,14:56 does it come in a smaller version approx 4-6 cm diameter? Asking for a friend,0.4939,Positive
+YouTube,UgyDIIINDUdgU3cY-qB4AaABAg,Time traveled Whosetheboss,0.0,Neutral
+YouTube,UgzEaJN4th4JuEzmxl94AaABAg,5:31 I’ll go with the iPhone 🙂🙂🙂 pls,0.7996,Positive
+YouTube,UgxrryRhD49EDr57MJl4AaABAg,7:55 thats literally physical garageband,0.0,Neutral
+YouTube,UgxpNhP8E1pW_Ql7IoJ4AaABAg,23:00 I can't ever see a remote controlled camera on your network ever going wrong! /s,-0.5255,Negative
+YouTube,Ugwtb5So0cGHpizkc2h4AaABAg,That mouth tongue thingy might be cool if it could be integrated into flight simulators and driving sims.  Good head tracking is hard to find for those sorts of games.,0.5859,Positive
+YouTube,Ugy4lTW5C-RJHySb6fZ4AaABAg,10:43 bro got the biceps,0.0,Neutral
+YouTube,UgweD0iU0ERixUxrD314AaABAg,20:08 it's just going to be used as next weird thing people used to no hit Elden ring,-0.4404,Negative
+YouTube,Ugx1dNCwNtVidBVc6jV4AaABAg,"10:25 Taking the term ""ice on my wrist"" quite literally",0.0,Neutral
+YouTube,UgycjnXWRUzLKJFahn14AaABAg,11:02 All of us immediately thought of Marques 😂,0.3612,Positive
+YouTube,Ugw326PtJvvzM9GVq914AaABAg,"18:28 One of the most hilarious sponsor segments I've ever seen lmao! You always make such good content, Arun—you never disappoint. 😂😂😂",0.7913,Positive
+YouTube,Ugwi9ozpYmJkA6bmP-54AaABAg,19:54 I love that the Minecraft camera is moving to his hand gestures xD,0.9042,Positive
+YouTube,UgzZMuswG73oh1UJ9xx4AaABAg,18:19 bro play minecraft,0.34,Positive
+YouTube,UgzyPk2vRHOASCXWO0t4AaABAg,"20:09 we'll see somebody on youtube speed running Elden Ring, one try, not getting hit, and no weapon with those mouthpad controller",-0.5267,Negative
+YouTube,UgzJFzgr4iyVRSOEglN4AaABAg,10:38 Are we gonna talk about the t-shirt?,0.0,Neutral
+YouTube,Ugx0F3GdIQ6bLbdil_x4AaABAg,23:35  that's  literally Hrithik  Roshan  tech from Dhoom 2.,0.0,Neutral
+YouTube,Ugz7DcdNMgyeBUoSR9B4AaABAg,"17:44 god i want one of these so badly. i’m not physically disabled, but i have a lot of other uses for it, especially since i have a lot of anxiety that can physically immobilise me sometimes.",-0.4302,Negative
+YouTube,UgxYpQwtnsqY22DFnud4AaABAg,Nerds with the mouth trackpad are going to have some serious head game,-0.0772,Negative
+YouTube,UgxEQhpJOIsLNTJdDWR4AaABAg,"18:58 yeah, and it also makes you smile like Molly from Chicken Run.",0.7351,Positive
+YouTube,Ugy4F8otvBKAUPhktKB4AaABAg,No pants?😂 3:39,0.0772,Positive
+YouTube,UgyGJYlwyFhFUoJ3vDB4AaABAg,"4:35 Uhmm Please don't do that, my heart almost dropped seeing this much memory getting thrown like that",0.5859,Positive
+YouTube,UgyqYrSSfubdUf2yTK94AaABAg,The vac looks like a bomb disposal robot disguised as a harmless puck.,-0.2023,Negative
+YouTube,UgyxdSKuszw2zyAXCxF4AaABAg,@16:08 that looks like a classic soldering Iron,0.3612,Positive
+YouTube,UgyrSzlgAW0ofm64CYl4AaABAg,19:43 HAS(head assisted speedrun) lol,0.4215,Positive
+YouTube,UgzbTIWVEgwc9f1pDYt4AaABAg,17:54 Definitely collaborated with Mike Tyson,0.4019,Positive
+YouTube,UgweOMHm7IWA34DJSR14AaABAg,Genuinely hard to find a vid this good nowadays,0.4543,Positive
+YouTube,UgxwltX2hAB1fCp-7Cd4AaABAg,"""What do I do with my hands on vacation."" -Arun, Oct 10 2026
+(19:31)",0.0,Neutral
+YouTube,UgzMsfzd1dsWR_r4ewl4AaABAg,"0:49 ""Are you just gonna leave me half finished?""",-0.0516,Negative
+YouTube,UgwfVdjGPhK7oH6umcN4AaABAg,The robovac + robotic are blew my head off 🤯,0.0,Neutral
+YouTube,UgyiYOYJEI4l2wWWz0V4AaABAg,I think that the most stuff is not tech from the future but only modern tech. But the mouthpad was really cool and I think that THAT is futuristic. I'm just at the drone rn but let's see what else is coming,0.5251,Positive
+YouTube,UgwCv9ehMOS6gi8qpwx4AaABAg,15:20 all 3 of those 😭😭,0.6124,Positive
+YouTube,UgxVGz94_TQBGZW54VV4AaABAg,05:25 the iphone looks better bro 😭,0.6597,Positive
+YouTube,Ugwkim6mQEyzYL-dlK54AaABAg,11:50 the classic brand clash,0.0,Neutral
+YouTube,UgyH91FowD5jyRmL3fZ4AaABAg,"That vacuum cleaner needs a flashing orange light while the arm is operating, and some audible signals—like a forklift 😂😂😂",0.802,Positive
+YouTube,UgySCSrl96wU_TbYqDh4AaABAg,13:08 *what*,0.0,Neutral
+YouTube,UgwStAGc0s4Swdc1Iql4AaABAg,"The guitar looks cool, (edit) I know it’s a digital keytar but still it looks cool, doesn’t mean that it’s good or bad",0.4019,Positive
+YouTube,UgwdVeI7iktiS2eHEFJ4AaABAg,Kinda romantic how non of us have finished this yet,0.3415,Positive
+YouTube,UgxAaqUgrDXu0eBtO2l4AaABAg,Just come from a trip and there's s lot of snacks in hone along with new mrwhosetheboss video,0.0,Neutral
+YouTube,UgyGdggx1hTlyyREdxR4AaABAg,"Came for the hair clippers, stayed to watch a robot vacuum bully a shoe 23:20 Tech is a fever dream bro 🫪",-0.5994,Negative
+YouTube,Ugz2w_9Grif-s-5V6a54AaABAg,13:43 reminds me of ps5 headphones the way they look,0.0,Neutral
+YouTube,UgwPeKBWpnu9HTrpaDt4AaABAg,No one is talking about how ripped he's getting or am i the only one seeing that 11:19,-0.296,Negative
+YouTube,UgxfOq6bPvOuAul1xSR4AaABAg,Your explanation is underrated I will come back to watch it again.,0.3612,Positive
+YouTube,UgwEoVOqlsLaRP0CEjV4AaABAg,"Holy moly, craaazzzyyyy refresh pull",0.0,Neutral
+YouTube,Ugy4jCGCfsbFY6LN_Pt4AaABAg,2:00 i thought u gonna stand there until it's full charge :D,0.6166,Positive
+YouTube,UgwJJlA8MU8Mtu5Sdod4AaABAg,"2:00 point isn't charging your phone, point is not cooking your head and wow that's awesome",0.836,Positive
+YouTube,UgzX83BKAwp9_gNWyCN4AaABAg,Your editing is getting better every video.,0.4404,Positive
+YouTube,UgxoqKggUbHXjzsdKR14AaABAg,Holy insane crazy refresh pull,0.4588,Positive
+YouTube,Ugyl-Rukj_qd5BlmnT14AaABAg,"The solar hat could be good for when your outside, and your phone starts getting low, it won't charge super fast, but the battery won't go flat.",-0.1712,Negative
+YouTube,UgxwV4xSJmH8lvJ7G7h4AaABAg,"22:02 about the cam 
+What if you use it in a public place?",0.0,Neutral
+YouTube,UgxrYHLMvYQ82O5h02N4AaABAg,HoverAir Versa is straight out of a science fiction horror movie,-0.4215,Negative
+YouTube,Ugwx9ga30aISfT-5xYl4AaABAg,14:01 do they make a smaller version........,0.0,Neutral
+YouTube,UgzhtQLCk6-xmSGCzBB4AaABAg,2:21 the pc is already modular,0.0,Neutral
+YouTube,UgyIV_EhupC79MqfdtR4AaABAg,5:25 the iphone's cameras  definitely  looked better,0.6808,Positive
+YouTube,UgyfeYznBTRtar9FGON4AaABAg,I will say as someone with extreme temperature control problem I've had the Ember Wave 2 is a game changer way more then anyone word ever thing use it constantly unless on the charger which isn't needed often,-0.4019,Negative
+YouTube,UgxbO5-3cnnsfkne0eh4AaABAg,"4:45 MAAAAAN! I was hoping you would mention how bad their software looks. I’m an early adopter of that camera and it should not be marketed towards the AI features at all in my eyes. I have a couple pro cameras and I got it so I wouldn’t have to have that and my lenses and phone. As a whole, they really need to up their game because this software is a top complaint. Thanks Arun",0.2714,Positive
+YouTube,Ugw4-_lM4z38uuZXfqt4AaABAg,12:55 definitely the latter.,0.4019,Positive
+YouTube,UgyxdGEbyiKo1mT5YJR4AaABAg,15:38 the music engineering here was top notch,0.2023,Positive
+YouTube,UgzT92PhDmlfRs0bur54AaABAg,That guitar is probably inspired by the guitar in that one Grojband episode😂,0.6908,Positive
+YouTube,UgwVp0dmeX7TlyBV--x4AaABAg,Imagine living in the 90s and someone travels back in time to tell you the language of the next generation would be 67,0.0,Neutral
+YouTube,UgwzORbGH9EowbGh9IF4AaABAg,What did You do with his hair 1:02 😢,-0.4767,Negative
+YouTube,Ugz1ewPCFaEH0aOqeyt4AaABAg,16:03 strong wind,0.5106,Positive
+YouTube,UgzQb1vOBG3ZsWWnQ6J4AaABAg,"""No strings attached fun..."" that was dope",0.2023,Positive
+YouTube,UgwxiFT83xvIFfbkjz54AaABAg,21:00 if you think that was cool try the DJI neo 2,0.3182,Positive
+YouTube,Ugw999V_CdbG-HBaVIV4AaABAg,8:43 superb 👌,0.8816,Positive
+YouTube,Ugxe4E037JH0h7QulLt4AaABAg,Mrwhoisboss can we find smaller size of this tech? 15:04,0.0,Neutral
+YouTube,Ugy4sZ5ensWlMUFh8CV4AaABAg,18:36 i can see it can be very useful to people who can't use their hands to operate a mouse,0.4927,Positive
+YouTube,Ugx85sReLB5hIDc-Yxp4AaABAg,5:16 I think most people would still pick the iPhone look. The camera seems to struggle with focus Imagine most here still have no clue about Grokmaxus. Wtf?,-0.8074,Negative

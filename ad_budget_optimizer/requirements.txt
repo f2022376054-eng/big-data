@@ -1,0 +1,8 @@
+pandas>=2.0
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7
+nltk>=3.8
+emoji>=2.8
+psutil>=5.9
+pyspark==3.5.3

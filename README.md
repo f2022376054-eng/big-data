@@ -42,3 +42,9 @@ python youtube_comment_analyzer.py "https://www.youtube.com/watch?v=VIDEO_ID"
 ```
 
 Case-study video: *I tested the most Futuristic Tech - it scared me.* (Mrwhosetheboss)
+
+---
+
+# Project 2: Digital Advertising Budget Optimizer
+
+The [`ad_budget_optimizer`](ad_budget_optimizer) folder continues this analysis from the seller's side. It simulates NovaTech's advertising data (10k to 10 million records), compares Pandas, MapReduce and Spark on the same KPI job, reuses this project's VADER sentiment model as a brand-health signal, and recommends how to split Rs. 1 million across Google, Instagram, Facebook, YouTube and TikTok. See its [README](ad_budget_optimizer/README.md).

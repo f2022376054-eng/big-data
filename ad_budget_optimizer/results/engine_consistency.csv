@@ -1,0 +1,13 @@
+﻿dataset,engine,max_kpi_difference,identical
+10k,pandas,0.0,True
+10k,mapreduce,0.0,True
+10k,spark,0.0,True
+100k,pandas,0.0,True
+100k,mapreduce,0.0,True
+100k,spark,0.0,True
+1m,pandas,0.0,True
+1m,mapreduce,0.0,True
+1m,spark,0.0,True
+10m,pandas,0.0,True
+10m,mapreduce,0.0,True
+10m,spark,0.0,True

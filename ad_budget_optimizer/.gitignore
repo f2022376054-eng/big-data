@@ -1,0 +1,7 @@
+data/ad_data_100k.csv
+data/ad_data_1m.csv
+data/ad_data_10m.csv
+work/
+__pycache__/
+*.pyc
+~$*.docx

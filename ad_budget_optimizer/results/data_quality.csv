@@ -1,0 +1,10 @@
+﻿check,records
+missing values,1600
+unknown platform,0
+spend not positive,800
+negative revenue,0
+conversions exceed clicks,800
+clicks exceed impressions,800
+records loaded,1000000
+records removed,4000
+records kept,996000
