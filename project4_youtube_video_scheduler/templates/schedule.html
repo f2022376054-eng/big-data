@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% block title %}Schedule{% endblock %}
+{% block content %}
+<div class="page-head">
+  <div><h1>Schedule</h1><p>Every scheduled, pending, successful and failed upload. Times are shown in {{ current_user.timezone }}.</p></div>
+</div>
+<div class="tabs">
+  <a href="{{ url_for('schedule_list') }}" class="{{ 'on' if not status }}">All ({{ counts.values()|sum }})</a>
+  {% for key in ['scheduled', 'pending', 'uploading', 'published', 'failed', 'cancelled'] %}
+  <a href="{{ url_for('schedule_list', status=key) }}" class="{{ 'on' if status == key }}">{{ status_labels[key] }} ({{ counts.get(key, 0) }})</a>
+  {% endfor %}
+</div>
+<div class="card" style="padding:8px 12px">
+  {% if publications %}
+  <table>
+    <tr><th>Video</th><th>Scheduled for</th><th>Status</th><th>Attempts</th><th>YouTube</th><th></th></tr>
+    {% for p in publications %}
+    <tr>
+      <td><a href="{{ url_for('video_detail', video_id=p.video.id) }}">{{ p.video.title }}</a>{% if p.error %}<div class="hint" style="color:#b42c1f">{{ p.error }}</div>{% endif %}{% if p.warning %}<div class="hint" style="color:#9a6512">{{ p.warning }}</div>{% endif %}</td>
+      <td>{{ p.scheduled_at|dt }}{% if p.next_attempt_at %}<div class="hint">Retry at {{ p.next_attempt_at|dt('%H:%M') }}</div>{% endif %}</td>
+      <td><span class="badge {{ p.status }}">{{ status_labels[p.status] }}</span></td>
+      <td>{{ p.attempts }}</td>
+      <td>{% if p.youtube_url %}<a href="{{ p.youtube_url }}" target="_blank" rel="noopener">Watch</a>{% else %}<span class="muted">-</span>{% endif %}</td>
+      <td class="actions">
+        <a class="btn small" href="{{ url_for('publication_detail', pub_id=p.id) }}">Manage</a>
+        {% if p.status == 'failed' %}
+        <form method="post" action="{{ url_for('publication_retry', pub_id=p.id) }}"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><button class="btn small">Retry</button></form>
+        {% endif %}
+        {% if p.status in ['scheduled', 'pending', 'failed'] %}
+        <form method="post" action="{{ url_for('publication_cancel', pub_id=p.id) }}"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><button class="btn small danger">Cancel</button></form>
+        {% endif %}
+      </td>
+    </tr>
+    {% endfor %}
+  </table>
+  {% else %}<div class="empty">No uploads in this list.</div>{% endif %}
+</div>
+{% endblock %}

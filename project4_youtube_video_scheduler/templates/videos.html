@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block title %}Videos{% endblock %}
+{% block content %}
+<div class="page-head">
+  <div><h1>Videos</h1><p>Finished product videos stored on {{ storage_name }}. Preview, organise and schedule them.</p></div>
+  <a class="btn primary" href="{{ url_for('video_upload') }}">Upload video</a>
+</div>
+{% if folders %}
+<div class="tabs">
+  <a href="{{ url_for('videos') }}" class="{{ 'on' if not folder }}">All</a>
+  {% for f in folders %}<a href="{{ url_for('videos', folder=f) }}" class="{{ 'on' if folder == f }}">{{ f }}</a>{% endfor %}
+</div>
+{% endif %}
+{% if videos %}
+<div class="grid g3">
+  {% for v in videos %}
+  {% set p = v.latest_publication %}
+  <a class="video-card" href="{{ url_for('video_detail', video_id=v.id) }}" style="text-decoration:none">
+    <div class="poster">{% if v.thumbnail_key %}<img src="{{ media_url(v.thumbnail_key) }}" alt="">{% else %}&#9654;{% endif %}</div>
+    <div class="body">
+      <span class="title">{{ v.title }}</span>
+      <span class="muted">{{ v.product.name if v.product else 'No product' }} · {{ v.size_bytes|filesize }}</span>
+      <span>{% if p %}<span class="badge {{ p.status }}">{{ status_labels[p.status] }}</span> <span class="muted">{{ p.scheduled_at|dt }}</span>{% else %}<span class="badge cancelled">Not scheduled</span>{% endif %}</span>
+    </div>
+  </a>
+  {% endfor %}
+</div>
+{% else %}
+<div class="card empty">No videos yet.<br><a class="btn primary" href="{{ url_for('video_upload') }}">Upload a video</a></div>
+{% endif %}
+{% endblock %}

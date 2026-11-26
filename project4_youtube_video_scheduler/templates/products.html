@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block title %}Products{% endblock %}
+{% block content %}
+<div class="page-head">
+  <div><h1>Products</h1><p>Product details and photos from every angle, ready for your video generation tool.</p></div>
+  <a class="btn primary" href="{{ url_for('product_new') }}">+ New product</a>
+</div>
+{% if products %}
+<div class="grid g3">
+  {% for p in products %}
+  <a class="video-card" href="{{ url_for('product_detail', product_id=p.id) }}" style="text-decoration:none">
+    <div class="poster">{% if p.images %}<img src="{{ media_url(p.images[0].storage_key) }}" alt="">{% else %}&#128247;{% endif %}</div>
+    <div class="body">
+      <span class="title">{{ p.name }}</span>
+      <span class="muted">{{ p.images|length }} image{{ 's' if p.images|length != 1 }} · {{ p.videos.count() }} video{{ 's' if p.videos.count() != 1 }}{% if p.price %} · {{ p.price }}{% endif %}</span>
+    </div>
+  </a>
+  {% endfor %}
+</div>
+{% else %}
+<div class="card empty">No products yet.<br><a class="btn primary" href="{{ url_for('product_new') }}">Add your first product</a></div>
+{% endif %}
+{% endblock %}

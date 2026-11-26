@@ -1,0 +1,61 @@
+{% extends "base.html" %}
+{% block title %}Scheduled upload{% endblock %}
+{% block content %}
+<div class="page-head">
+  <div><h1>{{ pub.video.title }}</h1><p><span class="badge {{ pub.status }}">{{ status_labels[pub.status] }}</span> &nbsp;scheduled for {{ pub.scheduled_at|dt }}</p></div>
+  <a class="btn" href="{{ url_for('video_detail', video_id=pub.video.id) }}">Open video</a>
+</div>
+<div class="split">
+  <div>
+    <div class="card">
+      <h2>Upload details</h2>
+      <dl class="meta">
+        <dt>Status</dt><dd>{{ status_labels[pub.status] }}</dd>
+        <dt>Scheduled for</dt><dd>{{ pub.scheduled_at|dt }}</dd>
+        <dt>Attempts</dt><dd>{{ pub.attempts }}</dd>
+        {% if pub.next_attempt_at %}<dt>Next attempt</dt><dd>{{ pub.next_attempt_at|dt }}</dd>{% endif %}
+        <dt>Visibility</dt><dd>{{ pub.video.visibility|title }}</dd>
+        {% if pub.published_at %}<dt>Published</dt><dd>{{ pub.published_at|dt }}</dd>{% endif %}
+        {% if pub.youtube_url %}<dt>YouTube link</dt><dd><a href="{{ pub.youtube_url }}" target="_blank" rel="noopener">{{ pub.youtube_url }}</a></dd>{% endif %}
+        {% if pub.error %}<dt>Error</dt><dd style="color:#b42c1f">{{ pub.error }}</dd>{% endif %}
+        {% if pub.warning %}<dt>Warning</dt><dd style="color:#9a6512">{{ pub.warning }}</dd>{% endif %}
+      </dl>
+    </div>
+    <div class="card">
+      <h2>Activity log</h2>
+      <div class="log">
+        {% for entry in pub.logs %}<div class="{{ entry.level }}">{{ entry.created_at|dt('%d %b %H:%M:%S') }} · {{ entry.message }}</div>{% else %}<div>No activity yet.</div>{% endfor %}
+      </div>
+    </div>
+  </div>
+  <div>
+    {% if pub.status in ['scheduled', 'failed', 'cancelled'] %}
+    <div class="card">
+      <h2>{{ 'Reschedule' if pub.status == 'scheduled' else 'Schedule again' }}</h2>
+      <form method="post" action="{{ url_for('publication_reschedule', pub_id=pub.id) }}">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+        <div class="field"><label for="publish_at">New time</label><input type="datetime-local" id="publish_at" name="publish_at" min="{{ min_time }}" value="{{ local(pub.scheduled_at).strftime('%Y-%m-%dT%H:%M') }}" required></div>
+        <button class="btn primary">Save time</button>
+      </form>
+    </div>
+    {% endif %}
+    <div class="card">
+      <h2>Actions</h2>
+      <div class="actions">
+        {% if pub.status == 'failed' %}
+        <form method="post" action="{{ url_for('publication_retry', pub_id=pub.id) }}"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><button class="btn">Retry now</button></form>
+        {% endif %}
+        {% if pub.status in ['scheduled', 'pending', 'failed'] %}
+        <form method="post" action="{{ url_for('publication_cancel', pub_id=pub.id) }}"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><button class="btn danger">Cancel upload</button></form>
+        {% endif %}
+        {% if pub.status != 'uploading' %}
+        <form method="post" action="{{ url_for('publication_delete', pub_id=pub.id) }}" onsubmit="return confirm('Delete this schedule entry?')"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><button class="btn danger">Delete entry</button></form>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
+{% block scripts %}
+{% if pub.status in ['pending', 'uploading'] %}<script>setTimeout(() => location.reload(), 8000);</script>{% endif %}
+{% endblock %}

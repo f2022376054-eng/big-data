@@ -1,0 +1,79 @@
+{% extends "base.html" %}
+{% block title %}Upload video{% endblock %}
+{% block content %}
+<div class="page-head">
+  <div><h1>Upload video</h1><p>Upload a video you generated with any external tool. It is stored on {{ storage_name }} until it is published.</p></div>
+</div>
+<form method="post" enctype="multipart/form-data" id="upload-form">
+  <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+  <div class="split">
+    <div class="card">
+      <h2>YouTube details</h2>
+      <div class="field"><label for="product_id">Product</label>
+        <select id="product_id" name="product_id">
+          <option value="">No product</option>
+          {% for p in products %}<option value="{{ p.id }}" data-title="{{ p.title or p.name }}" data-description="{{ p.description or '' }}" data-tags="{{ p.tags or '' }}" {{ 'selected' if preselect == p.id or request.form.product_id == p.id|string }}>{{ p.name }}</option>{% endfor %}
+        </select>
+        <div class="hint">Choosing a product fills in its title, description and tags</div>
+      </div>
+      <div class="field"><label for="title">Title *</label><input type="text" id="title" name="title" maxlength="100" required value="{{ request.form.title }}"></div>
+      <div class="field"><label for="description">Description</label><textarea id="description" name="description" maxlength="5000">{{ request.form.description }}</textarea></div>
+      <div class="field"><label for="tags">Tags</label><input type="text" id="tags" name="tags" value="{{ request.form.tags }}" placeholder="Separate with commas"></div>
+      <div class="grid g2">
+        <div class="field"><label for="visibility">Visibility</label>
+          <select id="visibility" name="visibility">{% for v, l in visibility %}<option value="{{ v }}" {{ 'selected' if request.form.visibility == v }}>{{ l }}</option>{% endfor %}</select></div>
+        <div class="field"><label for="category_id">Category</label>
+          <select id="category_id" name="category_id">{% for v, l in categories %}<option value="{{ v }}">{{ l }}</option>{% endfor %}</select></div>
+      </div>
+      <div class="field"><label class="check"><input type="checkbox" name="made_for_kids"> Made for kids</label></div>
+    </div>
+    <div>
+      <div class="card">
+        <h2>Files</h2>
+        <div class="field"><label for="video">Video file *</label><input type="file" id="video" name="video" accept="video/*" required><div class="hint">MP4, MOV, WEBM, MKV or AVI</div></div>
+        <video id="local-preview" class="player" controls style="display:none"></video>
+        <div class="field" style="margin-top:14px"><label for="thumbnail">Custom thumbnail</label><input type="file" id="thumbnail" name="thumbnail" accept="image/jpeg,image/png"><div class="hint">JPG or PNG, up to 2 MB, 1280×720 recommended. The YouTube channel must be verified to use custom thumbnails.</div></div>
+        <div class="field"><label for="folder">Folder</label><input type="text" id="folder" name="folder" value="{{ request.form.folder }}" placeholder="e.g. Eid campaign"></div>
+      </div>
+      <div class="card">
+        <h2>Publishing time</h2>
+        <div class="field"><label for="publish_at">Publish at</label><input type="datetime-local" id="publish_at" name="publish_at" min="{{ min_time }}"><div class="hint">Your time zone: {{ current_user.timezone }}. Leave empty to schedule later.</div></div>
+      </div>
+    </div>
+  </div>
+  <div class="actions">
+    <button class="btn primary" id="submit">Upload</button>
+    <a class="btn" href="{{ url_for('videos') }}">Cancel</a>
+    <span class="muted" id="progress"></span>
+  </div>
+</form>
+{% endblock %}
+{% block scripts %}
+<script>
+const product = document.getElementById("product_id");
+function fillFromProduct(force) {
+  const o = product.selectedOptions[0];
+  if (!o || !o.value) return;
+  for (const [id, key] of [["title", "title"], ["description", "description"], ["tags", "tags"]]) {
+    const el = document.getElementById(id);
+    if (force || !el.value) el.value = o.dataset[key] || "";
+  }
+}
+product.addEventListener("change", () => fillFromProduct(true));
+fillFromProduct(false);
+document.getElementById("video").addEventListener("change", e => {
+  const f = e.target.files[0], v = document.getElementById("local-preview");
+  if (f) { v.src = URL.createObjectURL(f); v.style.display = "block"; }
+});
+document.getElementById("upload-form").addEventListener("submit", e => {
+  e.preventDefault();
+  const form = e.target, xhr = new XMLHttpRequest(), progress = document.getElementById("progress");
+  document.getElementById("submit").disabled = true;
+  xhr.upload.onprogress = ev => { if (ev.lengthComputable) progress.textContent = `Uploading… ${Math.round(ev.loaded / ev.total * 100)}%`; };
+  xhr.onload = () => { document.open(); document.write(xhr.responseText); document.close(); history.replaceState(null, "", xhr.responseURL); };
+  xhr.onerror = () => { progress.textContent = "Upload failed. Check your connection and try again."; document.getElementById("submit").disabled = false; };
+  xhr.open("POST", form.action || location.href);
+  xhr.send(new FormData(form));
+});
+</script>
+{% endblock %}

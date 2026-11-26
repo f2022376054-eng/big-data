@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+{% block title %}{{ 'Edit product' if product and product.id else 'New product' }}{% endblock %}
+{% block content %}
+<div class="page-head">
+  <div><h1>{{ 'Edit ' ~ product.name if product and product.id else 'New product' }}</h1><p>These details pre-fill the YouTube title, description and tags when you upload a video for this product.</p></div>
+</div>
+<form method="post" enctype="multipart/form-data">
+  <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+  <div class="split">
+    <div class="card">
+      <h2>Product details</h2>
+      <div class="field"><label for="name">Product name *</label><input type="text" id="name" name="name" value="{{ product.name if product else '' }}" required></div>
+      <div class="grid g2">
+        <div class="field"><label for="sku">SKU</label><input type="text" id="sku" name="sku" value="{{ product.sku or '' if product else '' }}"></div>
+        <div class="field"><label for="price">Price</label><input type="text" id="price" name="price" value="{{ product.price or '' if product else '' }}" placeholder="Rs. 4,999"></div>
+      </div>
+      <div class="field"><label for="title">Video title</label><input type="text" id="title" name="title" maxlength="100" value="{{ product.title or '' if product else '' }}"><div class="hint">Up to 100 characters (YouTube limit)</div></div>
+      <div class="field"><label for="description">Video description</label><textarea id="description" name="description" maxlength="5000">{{ product.description or '' if product else '' }}</textarea></div>
+      <div class="field"><label for="details">Other details</label><textarea id="details" name="details" placeholder="Materials, sizes, colours, warranty...">{{ product.details or '' if product else '' }}</textarea></div>
+      <div class="field"><label for="tags">Tags</label><input type="text" id="tags" name="tags" value="{{ product.tags or '' if product else '' }}" placeholder="gadget, review, unboxing"><div class="hint">Separate tags with commas</div></div>
+    </div>
+    <div class="card">
+      <h2>Product images</h2>
+      <p class="muted" style="margin-top:0">Upload photos from different angles. JPG, PNG or WEBP.</p>
+      <div class="field"><input type="file" name="images" id="images" accept="image/jpeg,image/png,image/webp" multiple></div>
+      <div id="angle-list"></div>
+      <div class="preview-grid" id="preview"></div>
+    </div>
+  </div>
+  <div class="actions">
+    <button class="btn primary">Save product</button>
+    <a class="btn" href="{{ url_for('product_detail', product_id=product.id) if product and product.id else url_for('products') }}">Cancel</a>
+  </div>
+</form>
+{% endblock %}
+{% block scripts %}
+<script>
+const angles = {{ angles|tojson }};
+document.getElementById("images").addEventListener("change", e => {
+  const list = document.getElementById("angle-list"), preview = document.getElementById("preview");
+  list.innerHTML = ""; preview.innerHTML = "";
+  [...e.target.files].forEach((f, i) => {
+    const row = document.createElement("div"); row.className = "image-row";
+    const name = document.createElement("div"); name.textContent = f.name; name.className = "muted"; name.style.alignSelf = "center"; name.style.overflow = "hidden";
+    const sel = document.createElement("select"); sel.name = "angles";
+    sel.innerHTML = angles.map((a, j) => `<option ${j === i % angles.length ? "selected" : ""}>${a}</option>`).join("");
+    row.append(name, sel); list.append(row);
+    const img = document.createElement("img"); img.src = URL.createObjectURL(f); preview.append(img);
+  });
+});
+</script>
+{% endblock %}

@@ -1,0 +1,83 @@
+{% extends "base.html" %}
+{% block title %}Dashboard{% endblock %}
+{% block content %}
+<div class="page-head">
+  <div><h1>Dashboard</h1><p>Your product videos, scheduled uploads and YouTube publishing status.</p></div>
+  <div class="actions"><a class="btn" href="{{ url_for('product_new') }}">+ Product</a><a class="btn primary" href="{{ url_for('video_upload') }}">Upload video</a></div>
+</div>
+
+{% if not account %}
+<div class="flash info">No YouTube channel is connected yet. <a href="{{ url_for('youtube_settings') }}">Connect your channel</a> so scheduled videos can be published.</div>
+{% endif %}
+
+<div class="grid g6">
+  {% for key in ['scheduled', 'pending', 'uploading', 'published', 'failed', 'cancelled'] %}
+  <a class="card stat {{ key }}" href="{{ url_for('schedule_list', status=key) }}" style="text-decoration:none;color:inherit">
+    <div class="v">{{ counts.get(key, 0) }}</div><div class="l">{{ status_labels[key] }}</div>
+  </a>
+  {% endfor %}
+</div>
+
+<div class="split">
+  <div>
+    <div class="card">
+      <h2>Upcoming uploads</h2>
+      {% if upcoming %}
+      <table>
+        <tr><th>Video</th><th>Publishes</th><th>Visibility</th><th></th></tr>
+        {% for p in upcoming %}
+        <tr>
+          <td><a href="{{ url_for('video_detail', video_id=p.video.id) }}">{{ p.video.title }}</a></td>
+          <td>{{ p.scheduled_at|dt }}</td>
+          <td><span class="badge {{ p.video.visibility }}">{{ p.video.visibility|title }}</span></td>
+          <td><a href="{{ url_for('publication_detail', pub_id=p.id) }}">Manage</a></td>
+        </tr>
+        {% endfor %}
+      </table>
+      {% else %}<div class="empty">Nothing scheduled. Upload a video and pick a publishing time.</div>{% endif %}
+    </div>
+    <div class="card">
+      <h2>Recent activity</h2>
+      {% if recent %}
+      <table>
+        <tr><th>Video</th><th>Status</th><th>Updated</th><th>YouTube</th></tr>
+        {% for p in recent %}
+        <tr data-pub="{{ p.id }}">
+          <td><a href="{{ url_for('publication_detail', pub_id=p.id) }}">{{ p.video.title }}</a>{% if p.error %}<div class="hint" style="color:#b42c1f">{{ p.error }}</div>{% endif %}</td>
+          <td><span class="badge {{ p.status }}" data-status>{{ status_labels[p.status] }}</span></td>
+          <td>{{ p.updated_at|dt }}</td>
+          <td>{% if p.youtube_url %}<a href="{{ p.youtube_url }}" target="_blank" rel="noopener">Watch</a>{% else %}<span class="muted">-</span>{% endif %}</td>
+        </tr>
+        {% endfor %}
+      </table>
+      {% else %}<div class="empty">No uploads yet.</div>{% endif %}
+    </div>
+  </div>
+  <div>
+    <div class="card">
+      <h2>YouTube channel</h2>
+      {% if account %}
+      <div class="channel">{% if account.channel_thumbnail %}<img src="{{ account.channel_thumbnail }}" alt="">{% endif %}
+        <div><strong>{{ account.channel_title }}</strong><div class="muted">Connected {{ account.connected_at|dt('%d %b %Y') }}</div></div></div>
+      {% else %}
+      <p class="muted">Not connected.</p><a class="btn primary" href="{{ url_for('youtube_settings') }}">Connect YouTube</a>
+      {% endif %}
+    </div>
+    <div class="card">
+      <h2>Library</h2>
+      <dl class="meta">
+        <dt>Products</dt><dd>{{ stats.products }}</dd>
+        <dt>Videos</dt><dd>{{ stats.videos }}</dd>
+        <dt>Video storage</dt><dd>{{ stats.storage|filesize }} on {{ storage_name }}</dd>
+      </dl>
+    </div>
+  </div>
+</div>
+{% endblock %}
+{% block scripts %}
+<script>
+const rows = [...document.querySelectorAll("[data-pub]")];
+const live = rows.filter(r => ["Pending", "Uploading"].includes(r.querySelector("[data-status]").textContent));
+if (live.length) setTimeout(() => location.reload(), 10000);
+</script>
+{% endblock %}

@@ -1,0 +1,59 @@
+{% extends "base.html" %}
+{% block title %}YouTube{% endblock %}
+{% block content %}
+<div class="page-head">
+  <div><h1>YouTube channel</h1><p>Connect your channel through Google's official OAuth 2.0 consent screen. Access tokens are encrypted before they are stored.</p></div>
+</div>
+<div class="split">
+  <div>
+    <div class="card">
+      <h2>Connection</h2>
+      {% if account %}
+      <div class="channel" style="margin-bottom:16px">{% if account.channel_thumbnail %}<img src="{{ account.channel_thumbnail }}" alt="">{% endif %}
+        <div><strong style="font-size:16px">{{ account.channel_title }}</strong>
+          <div class="muted">Channel ID {{ account.channel_id }}</div>
+          <div class="muted">Connected {{ account.connected_at|dt }}</div></div>
+      </div>
+      <div class="actions">
+        <a class="btn" href="https://www.youtube.com/channel/{{ account.channel_id }}" target="_blank" rel="noopener">Open channel</a>
+        <a class="btn" href="{{ url_for('youtube_connect') }}">Reconnect</a>
+        <form method="post" action="{{ url_for('youtube_disconnect') }}" onsubmit="return confirm('Disconnect this channel? Scheduled uploads will fail until you connect again.')">
+          <input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><button class="btn danger">Disconnect</button></form>
+      </div>
+      {% else %}
+      <p class="muted">No channel connected. You will be sent to Google to sign in and allow this app to upload videos to your channel.</p>
+      <a class="btn primary" href="{{ url_for('youtube_connect') }}">Connect with Google</a>
+      {% endif %}
+    </div>
+    {% if not configured %}
+    <div class="card">
+      <h2>Set up Google OAuth</h2>
+      <ol style="line-height:1.7;padding-left:18px;margin:0">
+        <li>In Google Cloud Console, enable the <strong>YouTube Data API v3</strong> for your project.</li>
+        <li>Configure the OAuth consent screen and add your Google account as a test user.</li>
+        <li>Create an <strong>OAuth client ID</strong> of type <em>Web application</em> with this authorised redirect URI:<br><code>{{ redirect_uri }}</code></li>
+        <li>Download the client JSON, save it as <code>client_secret.json</code> in the project folder and restart the app.</li>
+      </ol>
+    </div>
+    {% endif %}
+  </div>
+  <div>
+    <div class="card">
+      <h2>Permissions requested</h2>
+      <dl class="meta">
+        <dt>youtube.upload</dt><dd>Upload videos and set thumbnails</dd>
+        <dt>youtube.readonly</dt><dd>Read the channel name and ID</dd>
+      </dl>
+      <p class="hint" style="margin-top:12px">Google may restrict videos uploaded through an unverified API project to private. Verify the project in Google Cloud to publish public videos.</p>
+    </div>
+    <div class="card">
+      <h2>Time zone</h2>
+      <form method="post" action="{{ url_for('settings_timezone') }}">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+        <div class="field"><select name="timezone">{% for z in zones %}<option {{ 'selected' if z == current_user.timezone }}>{{ z }}</option>{% endfor %}</select><div class="hint">Publishing times you enter are interpreted in this zone</div></div>
+        <button class="btn">Save</button>
+      </form>
+    </div>
+  </div>
+</div>
+{% endblock %}

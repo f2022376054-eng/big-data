@@ -1,0 +1,62 @@
+{% extends "base.html" %}
+{% block title %}{{ product.name }}{% endblock %}
+{% block content %}
+<div class="page-head">
+  <div><h1>{{ product.name }}</h1><p>{% if product.sku %}SKU {{ product.sku }} · {% endif %}{{ product.price or 'No price set' }}</p></div>
+  <div class="actions">
+    <a class="btn" href="{{ url_for('product_edit', product_id=product.id) }}">Edit</a>
+    <a class="btn primary" href="{{ url_for('video_upload', product=product.id) }}">Upload video for this product</a>
+  </div>
+</div>
+<div class="split">
+  <div>
+    <div class="card">
+      <h2>Images from every angle ({{ product.images|length }})</h2>
+      {% if product.images %}
+      <div class="thumbs">
+        {% for img in product.images %}
+        <div class="thumb">
+          <a href="{{ media_url(img.storage_key) }}" target="_blank" rel="noopener"><img src="{{ media_url(img.storage_key) }}" alt="{{ img.angle }}"></a>
+          <div class="cap"><span>{{ img.angle or img.filename }}</span>
+            <form method="post" action="{{ url_for('image_delete', image_id=img.id) }}" onsubmit="return confirm('Remove this image?')"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><button class="link" title="Remove">&times;</button></form>
+          </div>
+        </div>
+        {% endfor %}
+      </div>
+      {% else %}<div class="empty">No images yet.</div>{% endif %}
+      <form method="post" action="{{ url_for('product_add_images', product_id=product.id) }}" enctype="multipart/form-data" class="actions" style="margin-top:16px">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+        <input type="file" name="images" accept="image/jpeg,image/png,image/webp" multiple required style="flex:1">
+        <select name="angles" style="width:150px">{% for a in angles %}<option>{{ a }}</option>{% endfor %}</select>
+        <button class="btn">Add images</button>
+      </form>
+    </div>
+    <div class="card">
+      <h2>Videos for this product</h2>
+      {% if videos %}
+      <table>
+        <tr><th>Title</th><th>Status</th><th>Uploaded</th></tr>
+        {% for v in videos %}
+        <tr><td><a href="{{ url_for('video_detail', video_id=v.id) }}">{{ v.title }}</a></td>
+          <td>{% set p = v.latest_publication %}{% if p %}<span class="badge {{ p.status }}">{{ status_labels[p.status] }}</span>{% else %}<span class="muted">Not scheduled</span>{% endif %}</td>
+          <td>{{ v.created_at|dt }}</td></tr>
+        {% endfor %}
+      </table>
+      {% else %}<div class="empty">Generate a video from these images with any video tool, then upload it here.</div>{% endif %}
+    </div>
+  </div>
+  <div class="card">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Video title</dt><dd>{{ product.title or '-' }}</dd>
+      <dt>Description</dt><dd style="white-space:pre-line">{{ product.description or '-' }}</dd>
+      <dt>Other details</dt><dd style="white-space:pre-line">{{ product.details or '-' }}</dd>
+      <dt>Tags</dt><dd>{{ product.tags or '-' }}</dd>
+      <dt>Created</dt><dd>{{ product.created_at|dt }}</dd>
+    </dl>
+    <form method="post" action="{{ url_for('product_delete', product_id=product.id) }}" onsubmit="return confirm('Delete this product and its images?')" style="margin-top:18px">
+      <input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><button class="btn danger small">Delete product</button>
+    </form>
+  </div>
+</div>
+{% endblock %}
