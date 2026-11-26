@@ -1,8 +1,8 @@
-# Digital Advertising Budget Optimizer
+# Project 2: Digital Advertising Budget Optimizer
 
-Project 2 of the big-data coursework. It answers one question: **how should NovaTech split its next Rs. 1 million of advertising across Facebook, Instagram, Google, TikTok and YouTube?**
+It answers one question: **how should NovaTech split its next Rs. 1 million of advertising across Facebook, Instagram, Google, TikTok and YouTube?**
 
-NovaTech is a case-study company selling the futuristic gadgets reviewed in the video analysed in Project 1 (YouTube Comment Analysis, in the root of this repository). Project 1 showed what viewers think about these products; this project shows what they buy through ads and where the money should go.
+NovaTech is a case-study company selling the futuristic gadgets reviewed in the video analysed in Project 1 (YouTube Comment Analysis, in [`project1_youtube_comment_analysis`](../project1_youtube_comment_analysis)). Project 1 showed what viewers think about these products; this project shows what they buy through ads and where the money should go.
 
 ## What it does
 
