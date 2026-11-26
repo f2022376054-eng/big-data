@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}Audience Intelligence{% endblock %} · Audience Intelligence Engine</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+</head>
+<body>
+<aside class="sidebar">
+  <div class="brand">
+    <div class="brand-mark">SA</div>
+    <div><strong>Audience Intelligence</strong><span>Lawn suits · Pakistan</span></div>
+  </div>
+  <nav>
+    {% for key, label, q in pages %}
+    <a href="{{ url_for('comment_explorer') if key == 'comments' else url_for(key) }}" class="{{ 'active' if active == key }}">
+      {% if q %}<span class="q">{{ q }}</span>{% endif %}{{ label }}
+    </a>
+    {% endfor %}
+  </nav>
+  <p class="note">All records are simulated for a class demonstration. Brands are anonymised.</p>
+</aside>
+<main>
+  <header class="page-head">
+    {% block head %}{% endblock %}
+  </header>
+  {% block content %}{% endblock %}
+</main>
+<script>
+const PALETTE = ["#2a78d6","#c2418f","#1f9e89","#f0a73a","#4c5fd5","#e34948","#8a6bd1","#5aa43c","#8a8984"];
+Chart.defaults.font.family = "Inter, Segoe UI, system-ui, sans-serif";
+Chart.defaults.color = "#52514e";
+Chart.defaults.plugins.legend.labels.boxWidth = 12;
+</script>
+{% block scripts %}{% endblock %}
+</body>
+</html>

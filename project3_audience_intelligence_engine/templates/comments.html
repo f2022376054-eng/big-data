@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+{% block title %}Comment explorer{% endblock %}
+{% block head %}
+<h1>Comment explorer</h1>
+<p>Table B with the fields the engine added: language type, topic, sentiment and purchase intent.</p>
+{% endblock %}
+{% block content %}
+<div class="card">
+  <form class="filters" method="get">
+    <input type="search" name="q" value="{{ filters.q }}" placeholder="Search text">
+    {% for key, label in [("topic", "All topics"), ("language_type", "All languages"), ("sentiment", "All sentiment"), ("purchase_intent", "All intent levels"), ("brand", "All brands")] %}
+    <select name="{{ key }}">
+      <option value="">{{ label }}</option>
+      {% for v in options[key] %}<option value="{{ v }}" {{ 'selected' if filters[key] == v }}>{{ v }}</option>{% endfor %}
+    </select>
+    {% endfor %}
+    <button type="submit">Filter</button>
+  </form>
+  <p class="sub">{{ total|num }} comments</p>
+  <table>
+    <tr><th>Post</th><th>Brand</th><th>Comment</th><th>Language</th><th>Topic</th><th>Sentiment</th><th class="n">Score</th><th>Purchase intent</th></tr>
+    {% for c in rows %}
+    <tr>
+      <td><a href="{{ url_for('post_detail', post_id=c.post_id) }}">{{ c.post_id }}</a></td><td>{{ c.brand }}</td>
+      <td class="{{ 'urdu' if c.language_type == 'Urdu' }}">{{ c.comment_text }}</td><td>{{ c.language_type }}</td><td><span class="tag">{{ c.topic }}</span></td>
+      <td><span class="tag {{ 'ok' if c.sentiment == 'Positive' else ('warn' if c.sentiment == 'Negative' else 'mid') }}">{{ c.sentiment }}</span></td>
+      <td class="n">{{ c.sentiment_score|num(3) }}</td><td>{{ c.purchase_intent }}</td>
+    </tr>
+    {% endfor %}
+  </table>
+  <div class="pager">
+    {% if page > 1 %}<a href="{{ url_for('comment_explorer', page=page - 1, **args) }}">&larr; Previous</a>{% endif %}
+    <span>Page {{ page }} of {{ pages_count }}</span>
+    {% if page < pages_count %}<a href="{{ url_for('comment_explorer', page=page + 1, **args) }}">Next &rarr;</a>{% endif %}
+  </div>
+</div>
+{% endblock %}

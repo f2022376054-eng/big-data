@@ -1,0 +1,46 @@
+﻿sub_cluster,topic,topic_purity,comments,top_ngrams,examples
+19,Availability,1.0,880,"avai, able, lable, labl, aila, avail, ailab",Ye Sialkot outlet pe available hai? | XL size available hai? | large size available hai? | Is this available in Multan?
+33,Availability,0.8,735,"still, till, stil, this",Is this still in stock? | Do you have this in large? | Do you have this in XL? | Do you have this in medium?
+21,Availability,1.0,464,"rest, estoc, esto, resto, tock, stock",Restock kab hoga? | یہ دوبارہ کب آئے گا؟
+36,Availability,1.0,316,"store, onlin, sirf, onli, stor",Online available hai ya sirf store mein?
+6,Availability,1.0,308,"ocke, will, ocked, tocke, when, cked",When will this be restocked?
+32,Availability,1.0,297,"khat, hatam, atam, hata, khata, gaya",Stock khatam ho gaya kya?
+24,Delivery question,1.0,1001,"deli, deliv, iver, eliv, elive, live, liver",Peshawar mein delivery kab tak hogi? | Hyderabad mein delivery kab tak hogi? | Do you deliver to Lahore? | Sialkot mein delivery kab tak hogi?
+7,Delivery question,1.0,687,"harg, charg, arges, rges, harge, arge, char",What are the delivery charges? | Delivery charges kitne hain?
+38,Delivery question,0.815,563,"days, many, liver, live","How many days for delivery to Peshawar? | How many days for delivery to Sialkot? | How many days for delivery to Multan? | Ordered 13 days ago, still not delivered"
+43,Delivery question,1.0,312,"cash, able, lable, vaila, vail, ilab",Cash on delivery available hai?
+2,Discount request,1.0,1176,"count, isco, scou, disco, disc, coun, iscou",Koi discount code hai? | Any discount on this suit? | 11.11 pe discount milega?
+22,Discount request,1.0,568,"sale, lage, gegi, agegi, ageg",سیل کب لگے گی؟ | Sale kab lagegi?
+15,Discount request,1.0,475,"there, comi, ther, here, oming, omin",Is there a sale coming?
+12,Discount request,1.0,437,"romo, promo, prom, code",Any promo code?
+1,Discount request,1.0,338,"sham, amil, shami, hamil, hami, sale",Sale mein ye bhi shamil hai?
+42,Discount request,1.0,320,"12.1, kitna, 12.12, 2.12, hoga",12.12 ko kitna off hoga?
+9,Fabric quality,1.0,623,"lawn, fabr, abric, abri, bric",Dupatta kis fabric ka hai? | Is the dupatta chiffon or lawn? | Is the fabric pure lawn?
+26,Fabric quality,0.714,560,"nahi, patla, patl, atla",Customer service response nahi kar rahi | Wash ke baad rang to nahi jata? | Kapra patla to nahi?
+44,Fabric quality,0.744,472,"qual, uali, lity, alit, quali, ality","Rang pehli wash mein utar gaya, ghatiya quality | Fabric quality kaisi hai? | Quality was nothing like the picture, very disappointed"
+41,Fabric quality,1.0,214,"fter, fade, afte, after, does, shing, shin",Does the colour fade after washing?
+16,Praise,1.0,818,"bsura, hoobs, obsu, khoo, hoob, bsur, khoob",Kya khoobsurat print hai | ماشاءاللہ بہت خوبصورت
+40,Praise,0.782,714,"pyar, yara, pyara, ohat, bohat, boha","Bohat pyara suit hai | Order abhi tak nahi aaya, bohat bura experience"
+18,Praise,0.701,665,"ours, lours, lour, colo, olou, olour, colou","Gorgeous colours 😍 | Need this in two colours, sending a message now"
+4,Praise,1.0,556,"raha, acha, ohat, boha",Bohat acha lag raha hai
+11,Praise,1.0,539,"arda, ardas, zaba, abard, abar, zabar, rdast",Zabardast collection ❤️
+5,Praise,1.0,480,"love, rint, prin, print",Love this print
+13,Praise,1.0,453,"eaut, autif, dres, eauti, utifu, utif, auti",Very beautiful dress!
+31,Praise,1.0,429,"lutel, bsol, nnin, tunn, tely, bsolu, nning",Absolutely stunning collection
+14,Praise,0.768,332,"pyara, pyar, yara, suit",بہت پیارا سوٹ ہے | بہت برا تجربہ، کوئی جواب نہیں دیتا
+10,Price inquiry,0.223,1052,"rice, pric, price, kapra, apra, kapr",قیمت کیا ہے؟ | کیا کپڑا اصلی لان ہے؟ | کیا اس پر ڈسکاؤنٹ ہے؟ | کیا medium سائز موجود ہے؟
+29,Price inquiry,1.0,633,"price, pric, rice, ائیں, تائی",Price? | اس سوٹ کی قیمت بتائیں
+3,Price inquiry,0.616,601,"kitni, itni, kitn, price, rice",Price kitni hai? | Shirt ki length kitni hai?
+17,Price inquiry,1.0,425,"much, this, ayei, ayein",How much is this one?
+30,Price inquiry,1.0,392,"what, suit, pric, rice",What's the price of this suit?
+25,Price inquiry,1.0,381,"hai., yada, zyad, zyada",Price bohat zyada hai.
+20,Price inquiry,1.0,375,"suit, rice, price, pric",Is suit ki price kya hai?
+28,Price inquiry,1.0,372,"hnga, itna, kyun, ehnga, ehng, mehn",Itna mehnga kyun hai?
+23,Price inquiry,1.0,342,"ayein, unst, bata, batay, ayei, unsti, tayei",Unstitched ki price batayein
+34,Purchase interest,0.56,898,"leas, plea, pleas, lease, ease, rice","Price please? | DM sent, please reply | Booking kar dein please"
+39,Purchase interest,1.0,731,"aise, kaise, rder, orde, order","آرڈر کیسے کریں؟ | Order kaise karein? | Paise wapis karein, kapra bakwas nikla | مجھے یہ آرڈر کرنا ہے"
+8,Purchase interest,1.0,528,"rder, orde, order, want",I want to order this | How can I place an order? | آرڈر ابھی تک نہیں آیا
+27,Purchase interest,1.0,290,"ujhe, mujh, ahiye, ahiy, chahi, chah",Mujhe ye chahiye
+37,Purchase interest,1.0,271,"ein., nbox, send, dein., tail, tails, deta",Inbox me details send kar dein.
+0,Sizing & fit,0.852,709,"hart, chart, size, share, hare",Size chart share kar dein | Wrong size received and no reply from support | سائز چارٹ بھیج دیں | Please share the size chart
+35,Sizing & fit,1.0,474,"stit, ched, tche, tched, stitc, titch, titc",Is the stitched version true to size? | Stitched mein milega?

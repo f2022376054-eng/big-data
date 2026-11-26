@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+{% block title %}Overview{% endblock %}
+{% block head %}
+<h1>Audience &amp; Campaign Intelligence</h1>
+<p>Instagram, TikTok and Facebook posts for women's lawn suits from five anonymised brands, plus the comments collected on them. The engine groups similar audience behaviour, flags unusual posts and turns the findings into marketing actions.</p>
+{% endblock %}
+{% block content %}
+{% set o = s.overview %}
+<div class="grid g4">
+  <div class="card stat"><div class="v">{{ o.posts|num }}</div><div class="l">posts</div></div>
+  <div class="card stat"><div class="v">{{ o.comments|num }}</div><div class="l">comments analysed</div></div>
+  <div class="card stat"><div class="v">{{ o.commenters|num }}</div><div class="l">unique commenters</div></div>
+  <div class="card stat"><div class="v">{{ s.q3.count }}</div><div class="l">unusual posts flagged</div></div>
+</div>
+<div class="grid g3">
+  <div class="card"><h2>Comment language</h2><p class="sub">Code-mixed: English, Roman Urdu and Urdu script</p><canvas id="lang"></canvas></div>
+  <div class="card"><h2>Comment sentiment</h2><p class="sub">VADER from Project 1 + Roman Urdu lexicon</p><canvas id="sent"></canvas></div>
+  <div class="card"><h2>Purchase intent</h2><p class="sub">Rule-based intent level per comment</p><canvas id="intent"></canvas></div>
+</div>
+<div class="grid g2">
+  <div class="card"><h2>What comments are about</h2><p class="sub">Share of all comments by discovered topic</p><canvas id="topics"></canvas></div>
+  <div class="card">
+    <h2>Model quality</h2>
+    <p class="sub">Checked against the generator's own labels, which the engine never sees</p>
+    <table>
+      <tr><td>Comment topic accuracy</td><td class="n">{{ s.evaluation.topic_accuracy|pct(1) }}</td></tr>
+      <tr><td>Topic agreement (adjusted Rand index)</td><td class="n">{{ s.evaluation.topic_adjusted_rand }}</td></tr>
+      <tr><td>Language detection accuracy</td><td class="n">{{ s.evaluation.language_accuracy|pct(1) }}</td></tr>
+      <tr><td>Audience segment agreement (adjusted Rand index)</td><td class="n">{{ s.evaluation.segment_adjusted_rand }}</td></tr>
+      <tr><td>Unusual-post precision</td><td class="n">{{ s.evaluation.anomaly_precision|pct(1) }}</td></tr>
+      <tr><td>Unusual-post recall</td><td class="n">{{ s.evaluation.anomaly_recall|pct(1) }}</td></tr>
+    </table>
+    <p class="sub" style="margin-top:12px">Data collected {{ o.collection_date }} · source: {{ o.source }} · category: {{ o.product_category }}</p>
+  </div>
+</div>
+{% endblock %}
+{% block scripts %}
+<script>
+const o = {{ s.overview|tojson }};
+const donut = (id, obj, colors) => new Chart(document.getElementById(id), {type:"doughnut", data:{labels:Object.keys(obj), datasets:[{data:Object.values(obj), backgroundColor:colors || PALETTE}]}, options:{plugins:{legend:{position:"bottom"}}, cutout:"60%"}});
+const sentColors = {Positive:"#2a78d6", Neutral:"#a9a8a3", Negative:"#e34948"};
+donut("lang", o.languages);
+donut("sent", o.sentiment, Object.keys(o.sentiment).map(k=>sentColors[k]));
+donut("intent", o.purchase_intent);
+const need = {{ s.q2.need_share|tojson }};
+new Chart(document.getElementById("topics"), {type:"bar", data:{labels:Object.keys(need), datasets:[{data:Object.values(need).map(v=>+(v*100).toFixed(1)), backgroundColor:"#2a78d6", borderRadius:4}]}, options:{indexAxis:"y", plugins:{legend:{display:false}}, scales:{x:{ticks:{callback:v=>v+"%"}}}}});
+</script>
+{% endblock %}

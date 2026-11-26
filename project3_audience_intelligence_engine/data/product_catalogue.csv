@@ -1,0 +1,76 @@
+﻿product_id,brand,product_name,type,price_pkr
+A001,Brand A,Printed Lawn 3-Piece,3-piece unstitched,11650
+A002,Brand A,Digital Print Lawn 2-Piece,2-piece stitched,10450
+A003,Brand A,Digital Print Lawn 3-Piece,3-piece unstitched,10200
+A004,Brand A,Embroidered Lawn 3-Piece,3-piece unstitched,11500
+A005,Brand A,Jacquard Lawn 3-Piece,3-piece unstitched,10550
+A006,Brand A,Printed Lawn 3-Piece,3-piece unstitched,11300
+A007,Brand A,Digital Print Lawn 3-Piece,3-piece stitched,14700
+A008,Brand A,Jacquard Lawn 2-Piece,2-piece unstitched,6500
+A009,Brand A,Embroidered Lawn 2-Piece,2-piece unstitched,8350
+A010,Brand A,Jacquard Lawn 2-Piece,2-piece unstitched,7600
+A011,Brand A,Embroidered Lawn 2-Piece,2-piece unstitched,7600
+A012,Brand A,Printed Lawn 3-Piece,3-piece unstitched,11550
+A013,Brand A,Embroidered Lawn 3-Piece,3-piece unstitched,11550
+A014,Brand A,Jacquard Lawn 3-Piece,3-piece unstitched,11000
+A015,Brand A,Jacquard Lawn 2-Piece,2-piece unstitched,6400
+B001,Brand B,Jacquard Lawn 3-Piece,3-piece stitched,11750
+B002,Brand B,Printed Lawn 3-Piece,3-piece unstitched,7500
+B003,Brand B,Printed Lawn 3-Piece,3-piece unstitched,8750
+B004,Brand B,Printed Lawn 3-Piece,3-piece unstitched,8750
+B005,Brand B,Digital Print Lawn 2-Piece,2-piece unstitched,6200
+B006,Brand B,Printed Lawn 2-Piece,2-piece unstitched,7100
+B007,Brand B,Printed Lawn 2-Piece,2-piece unstitched,5900
+B008,Brand B,Jacquard Lawn 3-Piece,3-piece unstitched,9400
+B009,Brand B,Digital Print Lawn 3-Piece,3-piece stitched,9500
+B010,Brand B,Digital Print Lawn 2-Piece,2-piece unstitched,6850
+B011,Brand B,Embroidered Lawn 2-Piece,2-piece unstitched,5600
+B012,Brand B,Printed Lawn 3-Piece,3-piece unstitched,8250
+B013,Brand B,Embroidered Lawn 3-Piece,3-piece unstitched,7350
+B014,Brand B,Embroidered Lawn 2-Piece,2-piece stitched,9050
+B015,Brand B,Digital Print Lawn 2-Piece,2-piece stitched,8700
+C001,Brand C,Printed Lawn 3-Piece,3-piece unstitched,6650
+C002,Brand C,Printed Lawn 3-Piece,3-piece unstitched,6450
+C003,Brand C,Embroidered Lawn 2-Piece,2-piece unstitched,4750
+C004,Brand C,Jacquard Lawn 3-Piece,3-piece stitched,8800
+C005,Brand C,Digital Print Lawn 3-Piece,3-piece unstitched,7550
+C006,Brand C,Printed Lawn 3-Piece,3-piece unstitched,7200
+C007,Brand C,Printed Lawn 2-Piece,2-piece unstitched,4600
+C008,Brand C,Digital Print Lawn 2-Piece,2-piece stitched,6850
+C009,Brand C,Printed Lawn 2-Piece,2-piece unstitched,4450
+C010,Brand C,Jacquard Lawn 3-Piece,3-piece stitched,7700
+C011,Brand C,Printed Lawn 3-Piece,3-piece unstitched,8250
+C012,Brand C,Digital Print Lawn 3-Piece,3-piece unstitched,6800
+C013,Brand C,Embroidered Lawn 3-Piece,3-piece unstitched,6000
+C014,Brand C,Jacquard Lawn 3-Piece,3-piece unstitched,7350
+C015,Brand C,Printed Lawn 2-Piece,2-piece unstitched,4950
+D001,Brand D,Digital Print Lawn 3-Piece,3-piece stitched,6450
+D002,Brand D,Printed Lawn 3-Piece,3-piece unstitched,5000
+D003,Brand D,Digital Print Lawn 3-Piece,3-piece stitched,8200
+D004,Brand D,Digital Print Lawn 2-Piece,2-piece stitched,5100
+D005,Brand D,Digital Print Lawn 2-Piece,2-piece stitched,4900
+D006,Brand D,Printed Lawn 2-Piece,2-piece unstitched,5150
+D007,Brand D,Jacquard Lawn 3-Piece,3-piece stitched,8450
+D008,Brand D,Embroidered Lawn 3-Piece,3-piece unstitched,6500
+D009,Brand D,Digital Print Lawn 3-Piece,3-piece unstitched,6450
+D010,Brand D,Printed Lawn 2-Piece,2-piece stitched,5000
+D011,Brand D,Printed Lawn 3-Piece,3-piece unstitched,5300
+D012,Brand D,Embroidered Lawn 3-Piece,3-piece stitched,6650
+D013,Brand D,Embroidered Lawn 3-Piece,3-piece stitched,7450
+D014,Brand D,Embroidered Lawn 2-Piece,2-piece unstitched,4000
+D015,Brand D,Printed Lawn 3-Piece,3-piece unstitched,5950
+E001,Brand E,Jacquard Lawn 3-Piece,3-piece unstitched,4200
+E002,Brand E,Jacquard Lawn 3-Piece,3-piece stitched,5150
+E003,Brand E,Jacquard Lawn 2-Piece,2-piece stitched,4200
+E004,Brand E,Embroidered Lawn 3-Piece,3-piece unstitched,5450
+E005,Brand E,Digital Print Lawn 2-Piece,2-piece stitched,3650
+E006,Brand E,Digital Print Lawn 3-Piece,3-piece unstitched,4150
+E007,Brand E,Printed Lawn 3-Piece,3-piece stitched,6050
+E008,Brand E,Jacquard Lawn 3-Piece,3-piece unstitched,5150
+E009,Brand E,Embroidered Lawn 2-Piece,2-piece unstitched,3900
+E010,Brand E,Jacquard Lawn 2-Piece,2-piece unstitched,3600
+E011,Brand E,Printed Lawn 3-Piece,3-piece unstitched,4550
+E012,Brand E,Embroidered Lawn 3-Piece,3-piece unstitched,5300
+E013,Brand E,Jacquard Lawn 3-Piece,3-piece unstitched,4300
+E014,Brand E,Digital Print Lawn 3-Piece,3-piece unstitched,4000
+E015,Brand E,Embroidered Lawn 3-Piece,3-piece unstitched,5250

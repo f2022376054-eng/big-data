@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block title %}{{ post.post_id }}{% endblock %}
+{% block head %}
+<h1>{{ post.post_id }} · {{ post.brand }} · {{ post.platform }}</h1>
+<p>{{ post.content_type }} for the {{ post.campaign }} campaign, posted {{ post.days_since_post }} days before collection.
+{% if post.anomaly_reason == post.anomaly_reason and post.anomaly_reason %}<br><strong>Flagged:</strong> {{ post.anomaly_reason }}{% endif %}</p>
+{% endblock %}
+{% block content %}
+<div class="grid g4">
+  <div class="card stat"><div class="v">{{ post.likes|num }}</div><div class="l">likes</div></div>
+  <div class="card stat"><div class="v">{{ post.comments_count|num }}</div><div class="l">comments</div></div>
+  <div class="card stat"><div class="v">{{ post.shares|num }}</div><div class="l">shares</div></div>
+  <div class="card stat"><div class="v">{{ post.engagement_index|num(2) }}</div><div class="l">engagement index</div></div>
+</div>
+<div class="card">
+  <h2>Collected comments</h2>
+  <table>
+    <tr><th>Comment</th><th>Language</th><th>Topic</th><th>Sentiment</th><th>Purchase intent</th></tr>
+    {% for c in comments %}
+    <tr><td class="{{ 'urdu' if c.language_type == 'Urdu' }}">{{ c.comment_text }}</td><td>{{ c.language_type }}</td><td><span class="tag">{{ c.topic }}</span></td>
+      <td><span class="tag {{ 'ok' if c.sentiment == 'Positive' else ('warn' if c.sentiment == 'Negative' else 'mid') }}">{{ c.sentiment }}</span></td><td>{{ c.purchase_intent }}</td></tr>
+    {% endfor %}
+  </table>
+</div>
+<p><a href="{{ url_for('anomalies') }}">&larr; Back to unusual posts</a></p>
+{% endblock %}
