@@ -15,3 +15,12 @@ Four connected projects. Each project has its own folder, README and code.
 - **Project 2** takes the seller's side: NovaTech sells those gadgets, and the budget optimizer reuses Project 1's sentiment model as a brand-health signal.
 - **Project 3** applies the same comment-analysis foundation to a Pakistani fashion brand, moving from sentiment to clustering of audience needs, segments and unusual campaign patterns.
 - **Project 4** automates the publishing side on YouTube, the platform studied in Project 1, so product videos go live on schedule without manual uploads.
+
+## Deploying on Vercel
+
+Projects 3 and 4 each deploy as their own Vercel project from this repository. Import the repository in Vercel and set the **Root Directory**:
+
+| Project | Root Directory | Type |
+|---|---|---|
+| 3 | `project3_audience_intelligence_engine` | Static website, no settings needed |
+| 4 | `project4_youtube_video_scheduler` | Flask app; needs the environment variables listed in its README (Postgres, Cloudflare R2, Google OAuth, cron secret) |
