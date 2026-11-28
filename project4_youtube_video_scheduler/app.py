@@ -16,10 +16,11 @@ from flask import (Flask, abort, flash, jsonify, redirect, render_template, requ
                    url_for)
 from flask_login import LoginManager, current_user, login_required, login_user, logout_user
 from sqlalchemy import func
+from werkzeug.middleware.proxy_fix import ProxyFix
 
 import scheduler
 import youtube
-from config import Config
+from config import INSTANCE_DIR, Config
 from models import Product, ProductImage, Publication, User, Video, YouTubeAccount, db, utcnow
 from storage import init_storage, new_key, storage
 
@@ -38,7 +39,9 @@ login_manager.login_message_category = "info"
 def create_app(config=Config):
     app = Flask(__name__)
     app.config.from_object(config)
-    os.makedirs(os.path.join(os.path.dirname(os.path.abspath(__file__)), "instance"), exist_ok=True)
+    if app.config["ON_VERCEL"]:
+        app.wsgi_app = ProxyFix(app.wsgi_app, x_for=1, x_proto=1, x_host=1)
+    os.makedirs(INSTANCE_DIR, exist_ok=True)
     db.init_app(app)
     login_manager.init_app(app)
     init_storage(app)
@@ -92,6 +95,45 @@ def save_upload(file, kind):
     return key, size
 
 
+UPLOAD_KINDS = {
+    "images": Config.ALLOWED_IMAGE_EXTENSIONS,
+    "videos": Config.ALLOWED_VIDEO_EXTENSIONS,
+    "thumbnails": {"jpg", "jpeg", "png"},
+}
+
+
+def incoming_files(field, kind):
+    items = []
+    keys = request.form.getlist(f"{field}_key")
+    names = request.form.getlist(f"{field}_name")
+    types = request.form.getlist(f"{field}_type")
+    prefix = f"users/{current_user.id}/{kind}/"
+    for i, key in enumerate(keys):
+        if not key.startswith(prefix) or ".." in key or not storage().exists(key):
+            continue
+        items.append({"key": key, "size": storage().size(key), "file": None,
+                      "name": names[i] if i < len(names) else os.path.basename(key),
+                      "type": types[i] if i < len(types) else None})
+    for file in request.files.getlist(field):
+        if file and file.filename:
+            file.stream.seek(0, os.SEEK_END)
+            size = file.stream.tell()
+            file.stream.seek(0)
+            items.append({"key": None, "size": size, "file": file, "name": file.filename, "type": file.mimetype})
+    return items
+
+
+def store(item, kind):
+    if item["key"]:
+        return item["key"], item["size"]
+    return save_upload(item["file"], kind)
+
+
+def discard(item):
+    if item["key"]:
+        storage().delete(item["key"])
+
+
 def schedule_video(video, when_utc):
     pub = Publication(video=video, user_id=current_user.id, scheduled_at=when_utc, status="scheduled")
     pub.log(f"Scheduled for {when_utc:%Y-%m-%d %H:%M} UTC")
@@ -105,7 +147,7 @@ def register_routes(app):
     def csrf_protect():
         if "csrf_token" not in session:
             session["csrf_token"] = secrets.token_urlsafe(32)
-        if request.method == "POST" and request.endpoint not in ("static",):
+        if request.method == "POST" and request.endpoint not in ("static", "cron_publish"):
             sent = request.form.get("csrf_token") or request.headers.get("X-CSRF-Token")
             if not sent or not secrets.compare_digest(sent, session["csrf_token"]):
                 abort(400, "Invalid or missing form token. Reload the page and try again.")
@@ -118,6 +160,8 @@ def register_routes(app):
             "storage_name": app.extensions["storage"].name,
             "media_url": lambda key: storage().url(key) if key else None,
             "local": utc_to_local,
+            "storage_warning": app.config.get("STORAGE_WARNING"),
+            "temporary_database": app.config["ON_VERCEL"] and app.config["SQLALCHEMY_DATABASE_URI"].startswith("sqlite"),
         }
 
     @app.template_filter("filesize")
@@ -236,19 +280,17 @@ def register_routes(app):
         return True
 
     def add_images(product):
-        files = request.files.getlist("images")
         angles = request.form.getlist("angles")
         position = len(product.images)
         added = 0
-        for i, file in enumerate(files):
-            if not file or not file.filename:
+        for i, item in enumerate(incoming_files("images", "images")):
+            if not allowed(item["name"], app.config["ALLOWED_IMAGE_EXTENSIONS"]):
+                discard(item)
+                flash(f"{item['name']} skipped: only JPG, PNG and WEBP images are accepted.", "error")
                 continue
-            if not allowed(file.filename, app.config["ALLOWED_IMAGE_EXTENSIONS"]):
-                flash(f"{file.filename} skipped: only JPG, PNG and WEBP images are accepted.", "error")
-                continue
-            key, size = save_upload(file, f"products/{product.id}/images")
+            key, size = store(item, "images")
             angle = angles[i] if i < len(angles) else ""
-            product.images.append(ProductImage(storage_key=key, filename=file.filename, angle=angle,
+            product.images.append(ProductImage(storage_key=key, filename=item["name"], angle=angle,
                                                position=position, size_bytes=size))
             position += 1
             added += 1
@@ -326,25 +368,28 @@ def register_routes(app):
     def video_upload():
         products_list = current_user.products.order_by(Product.name).all()
         if request.method == "POST":
-            file = request.files.get("video")
-            if not file or not file.filename:
+            files = incoming_files("video", "videos")
+            thumbs = incoming_files("thumbnail", "thumbnails")
+            item = files[0] if files else None
+            thumb = thumbs[0] if thumbs else None
+            if not item:
                 flash("Choose a video file to upload.", "error")
-            elif not allowed(file.filename, app.config["ALLOWED_VIDEO_EXTENSIONS"]):
+            elif not allowed(item["name"], app.config["ALLOWED_VIDEO_EXTENSIONS"]):
+                discard(item)
                 flash("Unsupported video format. Use MP4, MOV, WEBM, MKV or AVI.", "error")
             else:
                 video = Video(user_id=current_user.id)
                 error = fill_video(video)
-                thumb = request.files.get("thumbnail")
-                if not error and thumb and thumb.filename:
+                if not error and thumb:
                     error = check_thumbnail(thumb)
                 if error:
                     flash(error, "error")
                 else:
-                    key, size = save_upload(file, "videos")
+                    key, size = store(item, "videos")
                     video.storage_key, video.size_bytes = key, size
-                    video.filename, video.content_type = file.filename, file.mimetype
-                    if thumb and thumb.filename:
-                        video.thumbnail_key, _ = save_upload(thumb, "thumbnails")
+                    video.filename, video.content_type = item["name"], item["type"]
+                    if thumb:
+                        video.thumbnail_key, _ = store(thumb, "thumbnails")
                     db.session.add(video)
                     when = request.form.get("publish_at", "").strip()
                     if when:
@@ -382,12 +427,11 @@ def register_routes(app):
         return None
 
     def check_thumbnail(thumb):
-        if not allowed(thumb.filename, {"jpg", "jpeg", "png"}):
+        if not allowed(thumb["name"], {"jpg", "jpeg", "png"}):
+            discard(thumb)
             return "Thumbnails must be JPG or PNG images."
-        thumb.stream.seek(0, os.SEEK_END)
-        size = thumb.stream.tell()
-        thumb.stream.seek(0)
-        if size > app.config["MAX_THUMBNAIL_BYTES"]:
+        if thumb["size"] > app.config["MAX_THUMBNAIL_BYTES"]:
+            discard(thumb)
             return "Thumbnails must be 2 MB or smaller."
         return None
 
@@ -407,13 +451,13 @@ def register_routes(app):
     def video_edit(video_id):
         video = owned(Video, video_id)
         error = fill_video(video)
-        thumb = request.files.get("thumbnail")
-        if not error and thumb and thumb.filename:
-            error = check_thumbnail(thumb)
+        thumbs = incoming_files("thumbnail", "thumbnails")
+        if not error and thumbs:
+            error = check_thumbnail(thumbs[0])
             if not error:
                 if video.thumbnail_key:
                     storage().delete(video.thumbnail_key)
-                video.thumbnail_key, _ = save_upload(thumb, "thumbnails")
+                video.thumbnail_key, _ = store(thumbs[0], "thumbnails")
         if error:
             db.session.rollback()
             flash(error, "error")
@@ -543,6 +587,31 @@ def register_routes(app):
             db.session.commit()
             flash("Queued for another attempt.", "success")
         return redirect(request.referrer or url_for("schedule_list"))
+
+    @app.route("/uploads/presign", methods=["POST"])
+    @login_required
+    def uploads_presign():
+        data = request.get_json(silent=True) or {}
+        kind = data.get("kind", "")
+        filename = data.get("filename", "")
+        content_type = data.get("content_type") or "application/octet-stream"
+        if kind not in UPLOAD_KINDS or not allowed(filename, UPLOAD_KINDS[kind]):
+            return jsonify({"error": "This file type is not accepted."}), 400
+        key = new_key(current_user.id, kind, filename)
+        url = storage().presign_put(key, content_type)
+        if url is None:
+            return jsonify({"direct": False})
+        return jsonify({"direct": True, "key": key, "url": url, "content_type": content_type})
+
+    @app.route("/cron/publish", methods=["GET", "POST"])
+    def cron_publish():
+        secret = app.config["CRON_SECRET"]
+        header = request.headers.get("Authorization", "")
+        sent = header[7:].strip() if header.startswith("Bearer ") else request.args.get("key", "")
+        if not secret or not secrets.compare_digest(sent, secret):
+            abort(401)
+        processed = scheduler.process_due(app)
+        return jsonify({"ok": True, "processed": processed, "time": utcnow().isoformat() + "Z"})
 
     @app.route("/api/publications")
     @login_required

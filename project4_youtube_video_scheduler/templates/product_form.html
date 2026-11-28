@@ -4,7 +4,7 @@
 <div class="page-head">
   <div><h1>{{ 'Edit ' ~ product.name if product and product.id else 'New product' }}</h1><p>These details pre-fill the YouTube title, description and tags when you upload a video for this product.</p></div>
 </div>
-<form method="post" enctype="multipart/form-data">
+<form method="post" enctype="multipart/form-data" data-direct>
   <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
   <div class="split">
     <div class="card">
@@ -22,7 +22,7 @@
     <div class="card">
       <h2>Product images</h2>
       <p class="muted" style="margin-top:0">Upload photos from different angles. JPG, PNG or WEBP.</p>
-      <div class="field"><input type="file" name="images" id="images" accept="image/jpeg,image/png,image/webp" multiple></div>
+      <div class="field"><input type="file" name="images" id="images" data-kind="images" accept="image/jpeg,image/png,image/webp" multiple></div>
       <div id="angle-list"></div>
       <div class="preview-grid" id="preview"></div>
     </div>
@@ -30,6 +30,7 @@
   <div class="actions">
     <button class="btn primary">Save product</button>
     <a class="btn" href="{{ url_for('product_detail', product_id=product.id) if product and product.id else url_for('products') }}">Cancel</a>
+    <span class="muted" data-progress></span>
   </div>
 </form>
 {% endblock %}

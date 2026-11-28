@@ -33,7 +33,7 @@ def due_publications():
 
 def process_due(app):
     if not _lock.acquire(blocking=False):
-        return
+        return 0
     try:
         with app.app_context():
             due = due_publications()
@@ -42,8 +42,10 @@ def process_due(app):
                 pub.next_attempt_at = None
                 pub.log("Scheduled time reached; queued for upload")
             db.session.commit()
-            for pub in due:
-                publish(app, pub.id)
+            ids = [pub.id for pub in due]
+            for publication_id in ids:
+                publish(app, publication_id)
+            return len(ids)
     finally:
         _lock.release()
 

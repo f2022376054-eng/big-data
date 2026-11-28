@@ -24,8 +24,24 @@ class YouTubeError(Exception):
         self.retryable = retryable
 
 
+def client_config():
+    cfg = current_app.config
+    if cfg.get("GOOGLE_CLIENT_ID") and cfg.get("GOOGLE_CLIENT_SECRET"):
+        return {"web": {
+            "client_id": cfg["GOOGLE_CLIENT_ID"],
+            "client_secret": cfg["GOOGLE_CLIENT_SECRET"],
+            "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+            "token_uri": "https://oauth2.googleapis.com/token",
+            "redirect_uris": [cfg["OAUTH_REDIRECT_URI"]],
+        }}
+    if os.path.exists(cfg["GOOGLE_CLIENT_SECRETS_FILE"]):
+        with open(cfg["GOOGLE_CLIENT_SECRETS_FILE"], encoding="utf-8") as f:
+            return json.load(f)
+    return None
+
+
 def client_configured():
-    return os.path.exists(current_app.config["GOOGLE_CLIENT_SECRETS_FILE"])
+    return client_config() is not None
 
 
 def _fernet():
@@ -49,11 +65,7 @@ def _allow_local_http():
 
 def build_flow(state=None):
     _allow_local_http()
-    flow = Flow.from_client_secrets_file(
-        current_app.config["GOOGLE_CLIENT_SECRETS_FILE"],
-        scopes=current_app.config["YOUTUBE_SCOPES"],
-        state=state,
-    )
+    flow = Flow.from_client_config(client_config(), scopes=current_app.config["YOUTUBE_SCOPES"], state=state)
     flow.redirect_uri = current_app.config["OAUTH_REDIRECT_URI"]
     return flow
 

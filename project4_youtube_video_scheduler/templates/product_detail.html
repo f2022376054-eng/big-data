@@ -24,11 +24,12 @@
         {% endfor %}
       </div>
       {% else %}<div class="empty">No images yet.</div>{% endif %}
-      <form method="post" action="{{ url_for('product_add_images', product_id=product.id) }}" enctype="multipart/form-data" class="actions" style="margin-top:16px">
+      <form method="post" action="{{ url_for('product_add_images', product_id=product.id) }}" enctype="multipart/form-data" class="actions" style="margin-top:16px" data-direct>
         <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
-        <input type="file" name="images" accept="image/jpeg,image/png,image/webp" multiple required style="flex:1">
+        <input type="file" name="images" data-kind="images" accept="image/jpeg,image/png,image/webp" multiple required style="flex:1">
         <select name="angles" style="width:150px">{% for a in angles %}<option>{{ a }}</option>{% endfor %}</select>
         <button class="btn">Add images</button>
+        <span class="muted" data-progress></span>
       </form>
     </div>
     <div class="card">

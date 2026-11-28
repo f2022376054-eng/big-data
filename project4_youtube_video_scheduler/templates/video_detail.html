@@ -17,7 +17,7 @@
     </div>
     <div class="card">
       <h2>YouTube details</h2>
-      <form method="post" action="{{ url_for('video_edit', video_id=video.id) }}" enctype="multipart/form-data">
+      <form method="post" action="{{ url_for('video_edit', video_id=video.id) }}" enctype="multipart/form-data" data-direct>
         <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
         <div class="field"><label for="title">Title</label><input type="text" id="title" name="title" maxlength="100" value="{{ video.title }}" required></div>
         <div class="field"><label for="description">Description</label><textarea id="description" name="description" maxlength="5000">{{ video.description or '' }}</textarea></div>
@@ -29,10 +29,10 @@
         </div>
         <div class="grid g2">
           <div class="field"><label for="product_id">Product</label><select id="product_id" name="product_id"><option value="">No product</option>{% for p in products %}<option value="{{ p.id }}" {{ 'selected' if video.product_id == p.id }}>{{ p.name }}</option>{% endfor %}</select></div>
-          <div class="field"><label for="thumbnail">Replace thumbnail</label><input type="file" id="thumbnail" name="thumbnail" accept="image/jpeg,image/png"></div>
+          <div class="field"><label for="thumbnail">Replace thumbnail</label><input type="file" id="thumbnail" name="thumbnail" data-kind="thumbnails" accept="image/jpeg,image/png"></div>
         </div>
         <div class="field"><label class="check"><input type="checkbox" name="made_for_kids" {{ 'checked' if video.made_for_kids }}> Made for kids</label></div>
-        <button class="btn">Save details</button>
+        <div class="actions"><button class="btn">Save details</button><span class="muted" data-progress></span></div>
       </form>
     </div>
   </div>

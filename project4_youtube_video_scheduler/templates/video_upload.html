@@ -4,7 +4,7 @@
 <div class="page-head">
   <div><h1>Upload video</h1><p>Upload a video you generated with any external tool. It is stored on {{ storage_name }} until it is published.</p></div>
 </div>
-<form method="post" enctype="multipart/form-data" id="upload-form">
+<form method="post" enctype="multipart/form-data" id="upload-form" data-direct>
   <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
   <div class="split">
     <div class="card">
@@ -30,9 +30,9 @@
     <div>
       <div class="card">
         <h2>Files</h2>
-        <div class="field"><label for="video">Video file *</label><input type="file" id="video" name="video" accept="video/*" required><div class="hint">MP4, MOV, WEBM, MKV or AVI</div></div>
+        <div class="field"><label for="video">Video file *</label><input type="file" id="video" name="video" data-kind="videos" accept="video/*" required><div class="hint">MP4, MOV, WEBM, MKV or AVI</div></div>
         <video id="local-preview" class="player" controls style="display:none"></video>
-        <div class="field" style="margin-top:14px"><label for="thumbnail">Custom thumbnail</label><input type="file" id="thumbnail" name="thumbnail" accept="image/jpeg,image/png"><div class="hint">JPG or PNG, up to 2 MB, 1280×720 recommended. The YouTube channel must be verified to use custom thumbnails.</div></div>
+        <div class="field" style="margin-top:14px"><label for="thumbnail">Custom thumbnail</label><input type="file" id="thumbnail" name="thumbnail" data-kind="thumbnails" accept="image/jpeg,image/png"><div class="hint">JPG or PNG, up to 2 MB, 1280×720 recommended. The YouTube channel must be verified to use custom thumbnails.</div></div>
         <div class="field"><label for="folder">Folder</label><input type="text" id="folder" name="folder" value="{{ request.form.folder }}" placeholder="e.g. Eid campaign"></div>
       </div>
       <div class="card">
@@ -44,7 +44,7 @@
   <div class="actions">
     <button class="btn primary" id="submit">Upload</button>
     <a class="btn" href="{{ url_for('videos') }}">Cancel</a>
-    <span class="muted" id="progress"></span>
+    <span class="muted" data-progress></span>
   </div>
 </form>
 {% endblock %}
@@ -64,16 +64,6 @@ fillFromProduct(false);
 document.getElementById("video").addEventListener("change", e => {
   const f = e.target.files[0], v = document.getElementById("local-preview");
   if (f) { v.src = URL.createObjectURL(f); v.style.display = "block"; }
-});
-document.getElementById("upload-form").addEventListener("submit", e => {
-  e.preventDefault();
-  const form = e.target, xhr = new XMLHttpRequest(), progress = document.getElementById("progress");
-  document.getElementById("submit").disabled = true;
-  xhr.upload.onprogress = ev => { if (ev.lengthComputable) progress.textContent = `Uploading… ${Math.round(ev.loaded / ev.total * 100)}%`; };
-  xhr.onload = () => { document.open(); document.write(xhr.responseText); document.close(); history.replaceState(null, "", xhr.responseURL); };
-  xhr.onerror = () => { progress.textContent = "Upload failed. Check your connection and try again."; document.getElementById("submit").disabled = false; };
-  xhr.open("POST", form.action || location.href);
-  xhr.send(new FormData(form));
 });
 </script>
 {% endblock %}

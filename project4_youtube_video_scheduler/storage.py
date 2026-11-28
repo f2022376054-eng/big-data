@@ -47,6 +47,18 @@ class R2Storage:
         return self.client.generate_presigned_url(
             "get_object", Params={"Bucket": self.bucket, "Key": key}, ExpiresIn=self.expiry)
 
+    def presign_put(self, key, content_type):
+        return self.client.generate_presigned_url(
+            "put_object", Params={"Bucket": self.bucket, "Key": key, "ContentType": content_type},
+            ExpiresIn=self.expiry)
+
+    def exists(self, key):
+        try:
+            self.client.head_object(Bucket=self.bucket, Key=key)
+            return True
+        except Exception:
+            return False
+
     def download(self, key, path):
         self.client.download_file(self.bucket, key, path)
 
@@ -79,6 +91,12 @@ class LocalStorage:
     def url(self, key):
         return url_for("media", key=key)
 
+    def presign_put(self, key, content_type):
+        return None
+
+    def exists(self, key):
+        return os.path.exists(self.path(key))
+
     def download(self, key, path):
         shutil.copyfile(self.path(key), path)
 
@@ -93,8 +111,14 @@ class LocalStorage:
 
 
 def init_storage(app):
-    backend = app.config["STORAGE_BACKEND"]
-    app.extensions["storage"] = R2Storage(app.config) if backend == "r2" else LocalStorage(app.config)
+    app.config["STORAGE_WARNING"] = None
+    if app.config["STORAGE_BACKEND"] == "r2":
+        try:
+            app.extensions["storage"] = R2Storage(app.config)
+            return
+        except RuntimeError as exc:
+            app.config["STORAGE_WARNING"] = f"{exc}. Files are being stored temporarily on the server instead."
+    app.extensions["storage"] = LocalStorage(app.config)
 
 
 def storage():
