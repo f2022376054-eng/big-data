@@ -45,3 +45,7 @@ form.filters button{padding:7px 14px;border:0;border-radius:8px;background:var(-
 canvas{max-height:320px}
 @media(max-width:1000px){body{flex-direction:column}.sidebar{width:100%;height:auto;position:static}.g4,.g3,.g2{grid-template-columns:1fr 1fr}main{padding:18px 16px}}
 @media(max-width:600px){.g4,.g3,.g2{grid-template-columns:1fr}.rec{flex-direction:column}}
+.loading{color:var(--muted);padding:20px 0}
+code{background:#efeeeb;padding:1px 5px;border-radius:4px}
+.pager a{cursor:pointer}
+@media(max-width:1000px){.sidebar{padding:14px 16px}.brand{margin-bottom:10px}#nav{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px}#nav a{white-space:nowrap;flex-shrink:0;margin:0}.note{display:none}}

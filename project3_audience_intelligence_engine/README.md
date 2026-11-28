@@ -1,6 +1,6 @@
 # Project 3: Pakistan Social Audience & Campaign Intelligence Engine
 
-A clustering-based engine and small web application for a Lahore-based online brand selling **women's lawn suits** on Instagram, TikTok and Facebook. It groups similar audience behaviour, flags unusual posts and turns those findings into marketing decisions.
+A clustering-based engine and website for a Lahore-based online brand selling **women's lawn suits** on Instagram, TikTok and Facebook. It groups similar audience behaviour, flags unusual posts and turns those findings into marketing decisions.
 
 Project 1 (YouTube Comment Analysis) covered content and sentiment analysis of comments. This project reuses Project 1's VADER set-up, extended with a Roman Urdu and Urdu lexicon, but concentrates on **discovering audience segments and campaign opportunities**.
 
@@ -46,18 +46,28 @@ To work with real data, replace `posts.csv` and `comments.csv` with records coll
 | `config.py` | Brands, platforms, content types, campaigns, topics and model settings |
 | `generate_data.py` | Builds the simulated dataset |
 | `text_processing.py` | Language detection, normalisation, sentiment and purchase-intent rules |
-| `engine.py` | Runs the analysis for all five questions and writes `results/` |
-| `app.py` | Flask web application |
-| `templates/`, `static/` | Web pages and styling |
-| `results/` | Output tables and `summary.json` used by the web application |
+| `engine.py` | Runs the analysis for all five questions, writes `results/` and exports the website data to `web/data/` |
+| `web/` | The website: a static single-page app (`index.html`, `app.js`, `style.css`) that reads `web/data/*.json` |
+| `results/` | Output tables (CSV) and `summary.json` |
+| `vercel.json` | Vercel settings: serve `web/` as a static site |
 
-## Running
+## Running locally
 
 ```
 pip install -r requirements.txt
 python generate_data.py
 python engine.py
-python app.py
+python -m http.server 8000 --directory web
 ```
 
-Then open http://127.0.0.1:5000. Use `python app.py 8080` to run it on another port.
+Then open http://localhost:8000.
+
+## Deploying on Vercel
+
+The website is static: the analysis runs once on your computer, and Vercel only serves the finished pages and data. No build step or server is needed.
+
+1. In Vercel, choose **Add New → Project** and import this GitHub repository.
+2. Set **Root Directory** to `project3_audience_intelligence_engine`.
+3. Leave the framework preset as **Other** and click **Deploy**. `vercel.json` already tells Vercel to publish the `web/` folder.
+
+To update the site after changing the data or the model, run `python engine.py` again, commit the updated `web/data/` files and push. Vercel redeploys automatically.

@@ -13,7 +13,10 @@ Outputs (results/):
     comments_enriched.csv   every comment with language, topic, sentiment and purchase intent
     posts_enriched.csv      every post with engagement metrics, content group and anomaly flags
     *.csv                   summary tables for each question
-    summary.json            everything the web application displays
+    summary.json            everything the website displays
+
+Website data (web/data/):
+    summary.json, comments.json, posts.json   read by the static website in web/
 
 Usage:
     python engine.py
@@ -375,6 +378,28 @@ def recommendations(posts, by_type, by_campaign, need_share, segments, anomalies
     return pd.DataFrame(recs)
 
 
+def export_site(summary, comments, posts):
+    os.makedirs(C.SITE_DATA_DIR, exist_ok=True)
+
+    def dump(name, obj):
+        with open(os.path.join(C.SITE_DATA_DIR, name), "w", encoding="utf-8") as f:
+            json.dump(obj, f, ensure_ascii=False, separators=(",", ":"),
+                      default=lambda o: o.item() if hasattr(o, "item") else str(o))
+
+    comment_cols = ["comment_id", "post_id", "comment_text", "language_type", "topic", "sentiment",
+                    "sentiment_score", "purchase_intent"]
+    post_cols = ["post_id", "brand", "platform", "campaign", "content_type", "likes", "comments_count", "shares",
+                 "views", "days_since_post", "engagement_index", "anomaly_type", "anomaly_reason"]
+    c = comments[comment_cols].copy()
+    c["sentiment_score"] = c["sentiment_score"].round(3)
+    p = posts[post_cols].copy()
+    p["engagement_index"] = p["engagement_index"].round(3)
+    p[["anomaly_type", "anomaly_reason"]] = p[["anomaly_type", "anomaly_reason"]].fillna("")
+    dump("summary.json", summary)
+    dump("comments.json", {"columns": comment_cols, "rows": json.loads(c.to_json(orient="values", force_ascii=False))})
+    dump("posts.json", {"columns": post_cols, "rows": json.loads(p.to_json(orient="values", force_ascii=False))})
+
+
 def to_records(df, index_name=None):
     out = df.reset_index() if index_name else df.copy()
     return json.loads(out.to_json(orient="records", force_ascii=False))
@@ -452,9 +477,11 @@ def main():
         "q4": {"segments": to_records(segments.round(4), "segment"), "model": segment_model},
         "q5": to_records(recs),
         "evaluation": evaluation,
+        "topic_labels": C.TOPIC_LABELS,
     }
     with open(os.path.join(C.RESULTS_DIR, "summary.json"), "w", encoding="utf-8") as f:
         json.dump(summary, f, ensure_ascii=False, indent=1, default=lambda o: o.item() if hasattr(o, "item") else str(o))
+    export_site(summary, comments, posts)
 
     print(f"\n{len(posts):,} posts, {len(comments):,} comments")
     print(f"Comment topics: {topic_model['topics']} seeded clusters, {topic_model['discovery_k']} discovered sub-themes")
@@ -468,6 +495,7 @@ def main():
     if evaluation:
         print(f"Evaluation against generator labels: {evaluation}")
     print(f"\nResults written to {C.RESULTS_DIR}")
+    print(f"Website data written to {C.SITE_DATA_DIR}")
 
 
 if __name__ == "__main__":

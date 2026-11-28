@@ -20255,5 +20255,16 @@
   "segment_adjusted_rand": 0.8002,
   "anomaly_precision": 0.6901,
   "anomaly_recall": 0.7656
+ },
+ "topic_labels": {
+  "price": "Price inquiry",
+  "discount": "Discount request",
+  "delivery": "Delivery question",
+  "availability": "Availability",
+  "sizing": "Sizing & fit",
+  "fabric": "Fabric quality",
+  "purchase": "Purchase interest",
+  "praise": "Praise",
+  "complaint": "Order complaint"
  }
 }
