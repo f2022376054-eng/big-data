@@ -31,7 +31,7 @@ Status flow: `scheduled → pending → uploading → published`, or `failed` (r
 | `storage.py` | Cloudflare R2 storage, with a local-disk option for development |
 | `youtube.py` | OAuth flow, token encryption and refresh, channel lookup, video and thumbnail upload |
 | `scheduler.py` | Publishes due videos (background job locally, cron endpoint on Vercel) |
-| `api/index.py`, `vercel.json` | Vercel entry point, routing, function settings and daily cron job |
+| `vercel.json` | Daily Vercel Cron Job; Vercel detects the Flask app in `app.py` automatically |
 | `static/uploader.js` | Uploads files from the browser directly to R2 |
 | `config.py` | Settings read from `.env` |
 | `templates/`, `static/` | Web pages and styling |
@@ -68,7 +68,7 @@ Google may restrict videos uploaded through an unverified API project to private
 ## Deploying on Vercel
 
 1. Create a free Postgres database (for example **Neon** from the Vercel Marketplace, under the project's **Storage** tab). It adds `DATABASE_URL` (or `POSTGRES_URL`) automatically.
-2. In Vercel choose **Add New → Project**, import this GitHub repository and set **Root Directory** to `project4_youtube_video_scheduler`. Leave the framework preset as **Other**.
+2. In Vercel choose **Add New → Project**, import this GitHub repository and set **Root Directory** to `project4_youtube_video_scheduler`. Vercel detects the framework as **Flask**; keep that preset.
 3. Add these **Environment Variables**:
 
 | Variable | Value |
@@ -91,7 +91,7 @@ Vercel runs code only when a request arrives, so publishing is triggered by call
 - `vercel.json` registers a Vercel Cron Job that calls it once a day, the most often the free Hobby plan allows.
 - For publishing within a minute of the scheduled time, create a free job at [cron-job.org](https://cron-job.org) that calls `https://your-project.vercel.app/cron/publish?key=YOUR_CRON_SECRET` every minute.
 
-Each publishing run can last up to 60 seconds (set in `vercel.json`), which is enough for typical product videos of up to a few hundred MB.
+Each publishing run is limited by Vercel's function time limit (300 seconds by default), which is enough for typical product videos of up to a few hundred MB.
 
 ## Running locally
 
